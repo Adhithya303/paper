@@ -1,0 +1,60 @@
+{"id": 1, "cat": "status_prose", "text": "If the item already exists, the server responds with HTTP 409 and the client should retry later.", "gold": [["status_code", "HTTP 409"]]}
+{"id": 2, "cat": "status_prose", "text": "A 404 Not Found response means the resource could not be located.", "gold": [["status_code", "404 Not Found"]]}
+{"id": 3, "cat": "status_prose", "text": "The default status code is 200, but you can change it with the status_code parameter.", "gold": [["status_code", "status code is 200"], ["snake_case", "status_code"]]}
+{"id": 4, "cat": "status_prose", "text": "Return status_code=201 when a new user was created.", "gold": [["snake_case", "status_code"]]}
+{"id": 5, "cat": "status_prose", "text": "The 503 (Service Unavailable) status code indicates that the server is temporarily overloaded.", "gold": [["status_code", "503 (Service Unavailable)"]]}
+{"id": 6, "cat": "status_prose", "text": "Clients often see a 401 status when the token has expired.", "gold": [["status_code", "401 status"]]}
+{"id": 7, "cat": "status_prose", "text": "We sold 200 tickets and 404 people attended in 2021.", "gold": []}
+{"id": 8, "cat": "status_prose", "text": "An HTTP/1.1 server may answer with HTTP 307 to redirect temporarily.", "gold": [["status_code", "HTTP 307"]]}
+{"id": 9, "cat": "status_prose", "text": "Raise an HTTPException with status 422 if validation fails.", "gold": [["camelCase", "HTTPException"], ["status_code", "status 422"]]}
+{"id": 10, "cat": "status_prose", "text": "The 418 I'm a Teapot code is a joke from 1998.", "gold": []}
+{"id": 11, "cat": "path", "text": "Declare the route /users/{user_id} and read the parameter in your function.", "gold": [["path", "/users/{user_id}"]]}
+{"id": 12, "cat": "path", "text": "Open http://127.0.0.1:8000/items/5?q=somequery in your browser.", "gold": [["path", "/items/5"]]}
+{"id": 13, "cat": "path", "text": "The interactive docs are served at /docs and the alternative docs at /redoc.", "gold": [["path", "/docs"], ["path", "/redoc"]]}
+{"id": 14, "cat": "path", "text": "Mount the static files under /static so that /static/styles.css is available.", "gold": [["path", "/static"], ["path", "/static/styles.css"]]}
+{"id": 15, "cat": "path", "text": "A path like /files/{file_path:path} can contain slashes itself.", "gold": [["path", "/files/{file_path:path}"]]}
+{"id": 16, "cat": "path", "text": "See https://github.com/fastapi/fastapi/pull/1234 for the discussion.", "gold": []}
+{"id": 17, "cat": "path", "text": "Disk I/O and network I/O are both slow compared to memory access.", "gold": []}
+{"id": 18, "cat": "path", "text": "Use either the client and/or the server certificate; a 3/4 split is typical.", "gold": []}
+{"id": 19, "cat": "path", "text": "The token endpoint lives at /api/v1/token and expects form data.", "gold": [["path", "/api/v1/token"]]}
+{"id": 20, "cat": "path", "text": "Configuration is read from /etc/app/config.toml at startup.", "gold": []}
+{"id": 21, "cat": "function", "text": "Call get_openapi() to generate the schema yourself.", "gold": [["function", "get_openapi()"]]}
+{"id": 22, "cat": "function", "text": "The json.dumps function serializes an object to a string.", "gold": [["function", "json.dumps"]]}
+{"id": 23, "cat": "function", "text": "Use os.path.join(base, name) instead of string concatenation.", "gold": [["function", "os.path.join"]]}
+{"id": 24, "cat": "function", "text": "Decorate the function with @app.get(\"/items/\") to register it.", "gold": [["function", "app.get"]]}
+{"id": 25, "cat": "function", "text": "Here read_root() returns a dict, and read_root is the operation function.", "gold": [["function", "read_root()"], ["snake_case", "read_root"]]}
+{"id": 26, "cat": "function", "text": "The built-in len() returns the number of items.", "gold": [["function", "len()"]]}
+{"id": 27, "cat": "function", "text": "The parameter(s) you declare are validated automatically.", "gold": []}
+{"id": 28, "cat": "function", "text": "Start the server (see below) and then open the browser.", "gold": [] }
+{"id": 29, "cat": "function", "text": "Call await request.body() to get the raw bytes.", "gold": [["function", "request.body()"]]}
+{"id": 30, "cat": "function", "text": "Write your settings in main.py and run it with uvicorn.", "gold": []}
+{"id": 31, "cat": "snake", "text": "Set max_age on the cookie to control its lifetime.", "gold": [["snake_case", "max_age"]]}
+{"id": 32, "cat": "snake", "text": "The ACCESS_TOKEN_EXPIRE_MINUTES constant defines the token lifetime.", "gold": [["snake_case", "ACCESS_TOKEN_EXPIRE_MINUTES"]]}
+{"id": 33, "cat": "snake", "text": "Override __init__ to accept extra arguments.", "gold": [["snake_case", "__init__"]]}
+{"id": 34, "cat": "snake", "text": "Pass response_model_exclude_unset=True to skip default values.", "gold": [["snake_case", "response_model_exclude_unset"]]}
+{"id": 35, "cat": "snake", "text": "The dependency get_current_active_user depends on get_current_user.", "gold": [["snake_case", "get_current_active_user"], ["snake_case", "get_current_user"]]}
+{"id": 36, "cat": "snake", "text": "This is a well-known, so-called best practice.", "gold": []}
+{"id": 37, "cat": "snake", "text": "Enable the hash_password helper in your security module.", "gold": [["snake_case", "hash_password"]]}
+{"id": 38, "cat": "snake", "text": "Variables named like item_id are path parameters.", "gold": [["snake_case", "item_id"]]}
+{"id": 39, "cat": "camel", "text": "The externalValue field points to an example stored elsewhere.", "gold": [["camelCase", "externalValue"]]}
+{"id": 40, "cat": "camel", "text": "Create an APIRouter and include it in the main app.", "gold": [["camelCase", "APIRouter"]]}
+{"id": 41, "cat": "camel", "text": "Subclass BaseModel to declare the request body.", "gold": [["camelCase", "BaseModel"]]}
+{"id": 42, "cat": "camel", "text": "Use JSONResponse when you need to set custom headers.", "gold": [["camelCase", "JSONResponse"]]}
+{"id": 43, "cat": "camel", "text": "FastAPI is built on top of Starlette and works well with JavaScript frontends.", "gold": []}
+{"id": 44, "cat": "camel", "text": "In the browser, call fetch with the operationId you defined.", "gold": [["camelCase", "operationId"]]}
+{"id": 45, "cat": "camel", "text": "The OAuth2PasswordBearer class reads the token from the Authorization header.", "gold": [["camelCase", "OAuth2PasswordBearer"]]}
+{"id": 46, "cat": "camel", "text": "Python and Django developers will feel at home.", "gold": []}
+{"id": 47, "cat": "acronym", "text": "Authenticate with a JWT signed using a secret key.", "gold": [["acronym", "JWT"]]}
+{"id": 48, "cat": "acronym", "text": "Every API should document its error responses.", "gold": [["acronym", "API"]]}
+{"id": 49, "cat": "acronym", "text": "Send a GET request and expect an OK response.", "gold": []}
+{"id": 50, "cat": "acronym", "text": "The client MUST NOT send a body; servers SHOULD ignore it.", "gold": []}
+{"id": 51, "cat": "acronym", "text": "Enable CORS so the SPA on another origin can call the backend.", "gold": [["acronym", "CORS"], ["acronym", "SPA"]]}
+{"id": 52, "cat": "acronym", "text": "A is the first letter and I is a pronoun.", "gold": []}
+{"id": 53, "cat": "acronym", "text": "Many ORMs map tables to classes; SQL is generated for you.", "gold": [["acronym", "ORMs"], ["acronym", "SQL"]]}
+{"id": 54, "cat": "acronym", "text": "NOTE: this section applies only to the 3.12 release.", "gold": []}
+{"id": 55, "cat": "acronym", "text": "TLS protects the connection and the URL stays the same.", "gold": [["acronym", "TLS"], ["acronym", "URL"]]}
+{"id": 56, "cat": "mixed", "text": "When POST /items/ receives a duplicate, raise HTTPException(status_code=409) so the client gets HTTP 409.", "gold": [["path", "/items/"], ["function", "HTTPException"], ["status_code", "HTTP 409"]]}
+{"id": 57, "cat": "mixed", "text": "The get_user_by_id() helper is called by GET /users/{id} and returns a UserOut model.", "gold": [["function", "get_user_by_id()"], ["path", "/users/{id}"], ["camelCase", "UserOut"]]}
+{"id": 58, "cat": "mixed", "text": "Set the Content-Type header to application/json for JSON bodies.", "gold": [["acronym", "JSON"]]}
+{"id": 59, "cat": "mixed", "text": "Section 15.5.10 of RFC 9110 defines the semantics of 409 Conflict.", "gold": [["acronym", "RFC"], ["status_code", "409 Conflict"]]}
+{"id": 60, "cat": "mixed", "text": "Use asyncio.gather() to run coroutines concurrently, e.g. two HTTP calls.", "gold": [["function", "asyncio.gather()"], ["acronym", "HTTP"]]}

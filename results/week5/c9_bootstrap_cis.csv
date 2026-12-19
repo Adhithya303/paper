@@ -1,0 +1,11 @@
+slice,comparison,n,mean_a,mean_b,diff,ci_low,ci_high,excludes_zero,p_uncorrected
+Q-exact,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k20,90,0.8697,0.7148,0.1549,0.1088,0.2064,True,0.0001
+Q-exact,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k60,90,0.8697,0.6548,0.2149,0.1548,0.2809,True,0.0001
+Q-partial,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k20,90,0.7614,0.5328,0.2286,0.1718,0.2892,True,0.0001
+Q-partial,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k60,90,0.7614,0.4825,0.279,0.2154,0.3441,True,0.0001
+Q-paraphrase,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k20,25,0.5989,0.6936,-0.0947,-0.1801,-0.0239,True,0.027097
+Q-paraphrase,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k60,25,0.5989,0.688,-0.0892,-0.1754,-0.0171,True,0.040496
+IDQ_pooled,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k20,205,0.7891,0.6323,0.1568,0.1202,0.1948,True,0.0001
+IDQ_pooled,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k60,205,0.7891,0.5832,0.206,0.1636,0.2503,True,0.0001
+Q-control,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k20,30,0.6585,0.6708,-0.0123,-0.0369,0.0,False,1.0
+Q-control,E6_E2-dual_I2_k20 vs RRF_E2-dual_E3_k60,30,0.6585,0.6819,-0.0234,-0.0591,0.0,False,0.490251

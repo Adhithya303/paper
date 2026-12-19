@@ -1,0 +1,30 @@
+{"query_id": "neg_01", "id_type": "status_code", "invented_identifier": "HTTP 499", "query": "what does HTTP 499 client closed request mean in fastapi"}
+{"query_id": "neg_02", "id_type": "status_code", "invented_identifier": "HTTP 461", "query": "how to handle HTTP 461 status error in python http client"}
+{"query_id": "neg_03", "id_type": "status_code", "invented_identifier": "HTTP 519", "query": "returning 519 status when upstream quorum times out"}
+{"query_id": "neg_04", "id_type": "status_code", "invented_identifier": "HTTP 478", "query": "when does a proxy send HTTP 478 status code"}
+{"query_id": "neg_05", "id_type": "status_code", "invented_identifier": "HTTP 532", "query": "handling 532 status overload in rfc 9110"}
+{"query_id": "neg_06", "id_type": "status_code", "invented_identifier": "HTTP 444", "query": "nginx style HTTP 444 no response handling"}
+{"query_id": "neg_07", "id_type": "function", "invented_identifier": "fastapi.mount_quantum()", "query": "how to use fastapi.mount_quantum() for sub applications"}
+{"query_id": "neg_08", "id_type": "function", "invented_identifier": "os.path.znormalize()", "query": "normalizing unicode paths with os.path.znormalize()"}
+{"query_id": "neg_09", "id_type": "function", "invented_identifier": "asyncio.wait_quorum()", "query": "waiting for majority tasks using asyncio.wait_quorum()"}
+{"query_id": "neg_10", "id_type": "function", "invented_identifier": "hashlib.blake9x()", "query": "computing digests with hashlib.blake9x() in python"}
+{"query_id": "neg_11", "id_type": "function", "invented_identifier": "socket.set_warp_opt()", "query": "configuring low latency sockets via socket.set_warp_opt()"}
+{"query_id": "neg_12", "id_type": "function", "invented_identifier": "ctypes.load_nebula()", "query": "loading shared libraries using ctypes.load_nebula()"}
+{"query_id": "neg_13", "id_type": "function", "invented_identifier": "Path.is_portal()", "query": "checking filesystem mount points with Path.is_portal()"}
+{"query_id": "neg_14", "id_type": "function", "invented_identifier": "itertools.hyperzip()", "query": "combining uneven iterators with itertools.hyperzip()"}
+{"query_id": "neg_15", "id_type": "path", "invented_identifier": "/v9/telemetry/warp/{zone}", "query": "routing requests to /v9/telemetry/warp/{zone} in fastapi"}
+{"query_id": "neg_16", "id_type": "path", "invented_identifier": "/internal/flux/capacitor", "query": "protecting /internal/flux/capacitor with oauth2 bearer"}
+{"query_id": "neg_17", "id_type": "path", "invented_identifier": "/api/v7/quasar/{orbit_id}", "query": "declaring path parameter on /api/v7/quasar/{orbit_id}"}
+{"query_id": "neg_18", "id_type": "path", "invented_identifier": "/sys/proc/hyperion", "query": "reading process info from /sys/proc/hyperion on linux"}
+{"query_id": "neg_19", "id_type": "path", "invented_identifier": "/graphql/v9/chronos", "query": "streaming responses from /graphql/v9/chronos endpoint"}
+{"query_id": "neg_20", "id_type": "path", "invented_identifier": "/metrics/tachyon/dump", "query": "exporting opentelemetry metrics to /metrics/tachyon/dump"}
+{"query_id": "neg_21", "id_type": "snake_case", "invented_identifier": "MAX_HYPER_RETRIES", "query": "setting MAX_HYPER_RETRIES for backoff retries"}
+{"query_id": "neg_22", "id_type": "snake_case", "invented_identifier": "enable_flux_cache", "query": "how does enable_flux_cache affect http caching"}
+{"query_id": "neg_23", "id_type": "snake_case", "invented_identifier": "socket_warp_timeout", "query": "configuring socket_warp_timeout on tcp connections"}
+{"query_id": "neg_24", "id_type": "snake_case", "invented_identifier": "pydantic_astral_mode", "query": "enabling pydantic_astral_mode for strict validation"}
+{"query_id": "neg_25", "id_type": "snake_case", "invented_identifier": "uvicorn_photon_workers", "query": "tuning uvicorn_photon_workers in container deployment"}
+{"query_id": "neg_26", "id_type": "snake_case", "invented_identifier": "ssl_quantum_ciphers", "query": "configuring ssl_quantum_ciphers in python ssl context"}
+{"query_id": "neg_27", "id_type": "acronym", "invented_identifier": "QTPX", "query": "configuring QTPX transport framing in http"}
+{"query_id": "neg_28", "id_type": "acronym", "invented_identifier": "ZGRPC", "query": "serving ZGRPC endpoints alongside fastapi routes"}
+{"query_id": "neg_29", "id_type": "acronym", "invented_identifier": "XASN9", "query": "parsing XASN9 certificates in python ssl"}
+{"query_id": "neg_30", "id_type": "acronym", "invented_identifier": "VQLB", "query": "using VQLB load balancing with proxy root path"}

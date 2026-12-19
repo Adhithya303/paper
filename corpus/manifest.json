@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "min_tokens": 100,
+  "max_tokens": 400,
+  "python_passage_cap": 10000,
+  "corpora": {
+    "fastapi": {
+      "license": "MIT",
+      "repo": "https://github.com/fastapi/fastapi",
+      "commit": "be154114d8e42cb8700f6da5e674581ee45acca0",
+      "tag": "0.168.3",
+      "output_file": "corpus/fastapi_passages.jsonl",
+      "stats": {
+        "pages": 159,
+        "passages": 1084,
+        "pages_with_inlined_code": 92,
+        "total_unique_inlined_per_page": 303
+      }
+    },
+    "python": {
+      "license": "PSF License Agreement (code examples 0BSD)",
+      "repo": "https://github.com/python/cpython",
+      "commit": "8183fa5e3f78ca6ab862de7fb8b14f3d929421e0",
+      "tag": "v3.13.9",
+      "output_file": "corpus/python_passages.jsonl",
+      "stats": {
+        "total_pages_parsed": 330,
+        "raw_passages_measured": 3036,
+        "sampled_whole_pages": false,
+        "kept_pages": 330,
+        "kept_passages": 3036
+      }
+    },
+    "rfc": {
+      "license": "IETF Trust Legal Provisions (TLP); chunked text NOT redistributed",
+      "source": "https://www.rfc-editor.org/rfc/rfc{9110,9111,9457}.txt",
+      "sha256": {
+        "rfc9110.txt": "21C1CDCE6AB0E5509B04D84A28000836C7A087CF786EFE6F04877EBFFF47232A",
+        "rfc9111.txt": "AEB52ADB3279D5F23DAE34F68AF11BD5CEF0A0AFF7FFCD014C9CA93C5302CF3E",
+        "rfc9457.txt": "F2B3DB92FB0BF3489CB3841A0DA0C0D88DFF40797B64D40B6123085183886C7B"
+      },
+      "output_file": "corpus/rfc_offsets.jsonl",
+      "download_script": "corpus/download_rfcs.py",
+      "stats": {
+        "files": 3,
+        "passages_per_rfc": {
+          "rfc9110.txt": 278,
+          "rfc9111.txt": 50,
+          "rfc9457.txt": 19
+        },
+        "passages": 347
+      }
+    }
+  },
+  "total_passages": 4467
+}

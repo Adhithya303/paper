@@ -1,0 +1,6 @@
+config_name,max_single_low_df,IDQ_ndcg10,IDQ_r10,Q-partial_ndcg10,Q-partial_r10,Q-paraphrase_ndcg10,Q-paraphrase_r10,Q-control_ndcg10,Q-control_r10,dev_Qcontrol_i2_fire_rate
+I2_max_single_low_df_None,None,0.7882,0.9463,0.7317,0.9222,0.6054,0.84,0.7083,0.8,0.68
+I2_max_single_low_df_10,10,0.7937,0.961,0.7362,0.9333,0.6344,0.92,0.7112,0.8,0.2
+I2_max_single_low_df_5,5,0.7913,0.961,0.7294,0.9333,0.6396,0.92,0.7112,0.8,0.2
+I2_max_single_low_df_2,2,0.7902,0.961,0.7294,0.9333,0.6396,0.92,0.7112,0.8,0.2
+I2_max_single_low_df_0,0,0.7877,0.961,0.7239,0.9333,0.6396,0.92,0.7112,0.8,0.2

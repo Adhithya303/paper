@@ -1,0 +1,41 @@
+{
+  "selected_max_single_low_df": 10,
+  "results": [
+    {
+      "negative_set": "neg_v1_week4",
+      "variant": "unfixed_w3",
+      "n": 30,
+      "i2_fired": 26,
+      "i2_firing_rate": 0.8667,
+      "top1_changed_vs_E4": 13,
+      "top1_change_rate": 0.4333
+    },
+    {
+      "negative_set": "neg_v1_week4",
+      "variant": "fixed_lowdf_10",
+      "n": 30,
+      "i2_fired": 14,
+      "i2_firing_rate": 0.4667,
+      "top1_changed_vs_E4": 9,
+      "top1_change_rate": 0.3
+    },
+    {
+      "negative_set": "neg_v2_week5_new",
+      "variant": "unfixed_w3",
+      "n": 30,
+      "i2_fired": 21,
+      "i2_firing_rate": 0.7,
+      "top1_changed_vs_E4": 8,
+      "top1_change_rate": 0.2667
+    },
+    {
+      "negative_set": "neg_v2_week5_new",
+      "variant": "fixed_lowdf_10",
+      "n": 30,
+      "i2_fired": 11,
+      "i2_firing_rate": 0.3667,
+      "top1_changed_vs_E4": 8,
+      "top1_change_rate": 0.2667
+    }
+  ]
+}

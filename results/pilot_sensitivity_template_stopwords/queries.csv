@@ -1,0 +1,51 @@
+qid,id_type,identifier,id_df,query,relevant_pid,relevant_page
+q00,status_code,HTTP 404,0,what does HTTP 404 mean,9,advanced/additional-responses.md
+q01,status_code,HTTP 202,1,find HTTP 202,528,tutorial/background-tasks.md
+q02,status_code,HTTP 401,2,what does HTTP 401 mean,283,how-to/authentication-error-status-code.md
+q03,status_code,HTTP 400,1,where is HTTP 400 documented,92,advanced/request-body-limits.md
+q04,status_code,HTTP 500,1,find HTTP 500,586,tutorial/dependencies/dependencies-with-yield.md
+q05,status_code,HTTP 200,0,how to use HTTP 200,12,advanced/additional-responses.md
+q06,path,/admin,2,find /admin,541,tutorial/bigger-applications.md
+q07,path,/static/styles.css,1,what does /static/styles.css mean,141,advanced/templates.md
+q08,path,/items/private/,1,find /items/private/,600,tutorial/dependencies/index.md
+q09,path,/uploads/,1,find /uploads/,90,advanced/request-body-limits.md
+q10,path,/home/user/code/superawesome-cli/app,1,what does /home/user/code/superawesome-cli/app mean,784,tutorial/testing.md
+q11,path,/components/schemas/ValidationError,1,what does /components/schemas/ValidationError mean,10,advanced/additional-responses.md
+q12,path,/api/v1/openapi.json,2,find /api/v1/openapi.json,34,advanced/behind-a-proxy.md
+q13,path,/items/bar,1,where is /items/bar documented,629,tutorial/handling-errors.md
+q14,path,/files/{file_path},1,find /files/{file_path},666,tutorial/path-params.md
+q15,path,/dave.jpg,1,where is /dave.jpg documented,555,tutorial/body-nested-models.md
+q16,function,add_task(),1,what does add_task() mean,530,tutorial/background-tasks.md
+q17,function,router.frontend(),1,where is router.frontend() documented,622,tutorial/frontend.md
+q18,function,get_openapi(),1,find get_openapi(),298,how-to/extending-openapi.md
+q19,function,data.items(),1,what does data.items() mean,684,tutorial/query-params-str-validations.md
+q20,function,get_http_client(),1,what does get_http_client() mean,583,tutorial/dependencies/dependencies-with-yield.md
+q21,function,APIRoute.get_route_handler(),1,how to use APIRoute.get_route_handler(),296,how-to/custom-request-and-route.md
+q22,function,generate_stream(),1,what does generate_stream() mean,24,advanced/advanced-dependencies.md
+q23,function,file.read(),2,find file.read(),133,advanced/stream-data.md
+q24,function,fetch(),1,what does fetch() mean,135,advanced/strict-content-type.md
+q25,function,close(),1,where is close() documented,691,tutorial/request-files.md
+q26,snake_camel,read_root,3,how to use read_root,324,index.md
+q27,snake_camel,dependencies_1,1,where is dependencies_1 documented,577,tutorial/dependencies/classes-as-dependencies.md
+q28,snake_camel,query_or_cookie_extractor,1,how to use query_or_cookie_extractor,602,tutorial/dependencies/sub-dependencies.md
+q29,snake_camel,item_name,2,find item_name,327,index.md
+q30,snake_camel,hero_db,1,how to use hero_db,774,tutorial/sql-databases.md
+q31,snake_camel,contact_type,1,how to use contact_type,698,tutorial/request-form-models.md
+q32,snake_camel,say_hi,2,where is say_hi documented,128,advanced/settings.md
+q33,snake_camel,first_name,2,how to use first_name,337,python-types.md
+q34,snake_camel,pydantic_settings,3,how to use pydantic_settings,126,advanced/settings.md
+q35,snake_camel,externalValue,1,find externalValue,721,tutorial/schema-extra-example.md
+q36,acronym,ISBN,1,what does ISBN mean,683,tutorial/query-params-str-validations.md
+q37,acronym,OTLP,2,what does OTLP mean,80,advanced/opentelemetry.md
+q38,acronym,PSGI,1,find PSGI,4,_llm-test.md
+q39,acronym,ORMs,3,what does ORMs mean,762,tutorial/sql-databases.md
+q40,acronym,ASCII,2,what does ASCII mean,104,advanced/security/http-basic-auth.md
+q41,acronym,ECDSA,1,how to use ECDSA,742,tutorial/security/oauth2-jwt.md
+q42,acronym,SPDX,2,find SPDX,645,tutorial/metadata.md
+q43,acronym,SPAs,1,find SPAs,623,tutorial/frontend.md
+q44,acronym,CPUs,2,how to use CPUs,256,deployment/server-workers.md
+q45,path,/ws/{room},1,what does /ws/{room} mean,82,advanced/opentelemetry.md
+q46,function,get_settings(),3,what does get_settings() mean,125,advanced/settings.md
+q47,snake_camel,base_url,1,where is base_url documented,370,reference/websockets.md
+q48,path,/baz.jpg,2,where is /baz.jpg documented,554,tutorial/body-nested-models.md
+q49,function,app.delete(),3,what does app.delete() mean,715,tutorial/response-status-code.md
