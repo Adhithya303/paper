@@ -1,0 +1,466 @@
+condition,split,query_id,query_type,id_type,corpus,query,relevant_passage_id,E1_rank,E1_hit10,E2_rank,E2_hit10,E2-dual_rank,E2-dual_hit10,E3_rank,E3_hit10,E4_rank,E4_hit10
+without_template_stopwords,dev,q0181,Q-exact,path,python,find /Library,python::library/configparser.rst::p005,,0,2.0,1,3.0,1,,0,,0
+without_template_stopwords,dev,q0182,Q-exact,path,python,how to use /proc/self/fd/,python::library/os.rst::p044,10.0,1,1.0,1,2.0,1,,0,28.0,0
+without_template_stopwords,dev,q0183,Q-exact,path,fastapi,where is /authors/ documented,fastapi::advanced/dataclasses.md::p002,11.0,0,5.0,1,1.0,1,,0,25.0,0
+without_template_stopwords,dev,q0184,Q-exact,path,python,what does /dev/urandom mean,python::library/os.rst::p072,1.0,1,2.0,1,2.0,1,,0,6.0,1
+without_template_stopwords,dev,q0185,Q-exact,path,python,where is /dev/ttyS0 documented,python::library/signal.rst::p009,1.0,1,1.0,1,1.0,1,,0,4.0,1
+without_template_stopwords,dev,q0186,Q-exact,path,fastapi,where is /send-notification/{email} documented,fastapi::tutorial/background-tasks.md::p001,1.0,1,1.0,1,1.0,1,6.0,1,1.0,1
+without_template_stopwords,dev,q0187,Q-exact,path,fastapi,what does /users/{user_id} mean,fastapi::tutorial/path-params.md::p003,2.0,1,2.0,1,1.0,1,10.0,1,1.0,1
+without_template_stopwords,dev,q0188,Q-exact,path,python,how to use /bin/echo,python::library/os.rst::p051,15.0,0,1.0,1,2.0,1,,0,33.0,0
+without_template_stopwords,dev,q0189,Q-exact,path,fastapi,where is /items/{item_id}/ws documented,fastapi::advanced/websockets.md::p003,2.0,1,15.0,0,1.0,1,,0,17.0,0
+without_template_stopwords,dev,q0190,Q-exact,path,python,what does /htbin mean,python::library/http.server.rst::p005,25.0,0,24.0,0,2.0,1,,0,50.0,0
+without_template_stopwords,dev,q0191,Q-exact,path,python,how to use /var/run/mysqld/mysqld.pid,python::library/configparser.rst::p007,1.0,1,1.0,1,1.0,1,,0,10.0,1
+without_template_stopwords,dev,q0192,Q-exact,path,fastapi,how to use /items/4.2,fastapi::tutorial/path-params.md::p001,,0,1.0,1,1.0,1,,0,,0
+without_template_stopwords,dev,q0193,Q-exact,path,fastapi,how to use /keyword-weights/,fastapi::tutorial/extra-models.md::p006,4.0,1,1.0,1,1.0,1,48.0,0,7.0,1
+without_template_stopwords,dev,q0194,Q-exact,path,fastapi,how to use /files/{file_path},fastapi::tutorial/path-params.md::p008,2.0,1,1.0,1,1.0,1,1.0,1,2.0,1
+without_template_stopwords,dev,q0195,Q-exact,path,python,find /dev/random,python::library/os.rst::p071,1.0,1,2.0,1,2.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0196,Q-exact,function,python,how to use shlex.read_token(),python::library/shlex.rst::p002,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0197,Q-exact,function,python,what does os.statvfs mean,python::library/os.rst::p012,1.0,1,13.0,0,1.0,1,5.0,1,2.0,1
+without_template_stopwords,dev,q0198,Q-exact,function,python,how to use set_child_watcher,python::library/asyncio-policy.rst::p002,2.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0199,Q-exact,function,python,find multiprocessing.RLock,python::library/multiprocessing.rst::p024,5.0,1,3.0,1,2.0,1,82.0,0,27.0,0
+without_template_stopwords,dev,q0200,Q-exact,function,python,find WeakMethod,python::library/weakref.rst::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0201,Q-exact,function,python,where is MaildirMessage.add_flag documented,python::library/mailbox.rst::p005,1.0,1,1.0,1,1.0,1,5.0,1,2.0,1
+without_template_stopwords,dev,q0202,Q-exact,function,python,where is dispatch_exception documented,python::library/bdb.rst::p002,1.0,1,1.0,1,1.0,1,11.0,0,1.0,1
+without_template_stopwords,dev,q0203,Q-exact,function,python,where is weight_male.pdf documented,python::library/statistics.rst::p016,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0204,Q-exact,function,python,what does sched_getscheduler mean,python::library/os.rst::p066,23.0,0,23.0,0,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0205,Q-exact,function,python,what does Logger.critical mean,python::library/logging.rst::p020,4.0,1,21.0,0,2.0,1,14.0,0,5.0,1
+without_template_stopwords,dev,q0206,Q-exact,function,python,what does S_ISDOOR mean,python::library/stat.rst::p000,29.0,0,27.0,0,1.0,1,21.0,0,1.0,1
+without_template_stopwords,dev,q0207,Q-exact,function,python,how to use runcall,python::library/pdb.rst::p002,4.0,1,4.0,1,2.0,1,,0,8.0,1
+without_template_stopwords,dev,q0208,Q-exact,function,python,how to use os.readv,python::library/os.rst::p016,1.0,1,1.0,1,1.0,1,,0,13.0,0
+without_template_stopwords,dev,q0209,Q-exact,function,python,how to use repr_TextIOWrapper,python::library/reprlib.rst::p002,1.0,1,1.0,1,1.0,1,6.0,1,1.0,1
+without_template_stopwords,dev,q0210,Q-exact,function,python,what does SubprocessTransport.get_pid() mean,python::library/asyncio-protocol.rst::p006,1.0,1,13.0,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0211,Q-exact,snake_case,python,how to use get_content_type,python::library/email.message.rst::p005,3.0,1,3.0,1,3.0,1,12.0,0,3.0,1
+without_template_stopwords,dev,q0212,Q-exact,snake_case,python,where is global_enum documented,python::library/enum.rst::p011,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0213,Q-exact,snake_case,python,find PRIO_PGRP,python::library/os.rst::p008,2.0,1,2.0,1,2.0,1,3.0,1,2.0,1
+without_template_stopwords,dev,q0214,Q-exact,snake_case,python,how to use P_PGID,python::library/os.rst::p062,2.0,1,2.0,1,2.0,1,,0,5.0,1
+without_template_stopwords,dev,q0215,Q-exact,snake_case,python,what does UF_NODUMP mean,python::library/stat.rst::p002,13.0,0,13.0,0,1.0,1,,0,26.0,0
+without_template_stopwords,dev,q0216,Q-exact,snake_case,python,where is MACOSX_DEPLOYMENT_TARGET documented,python::library/os.rst::p005,4.0,1,4.0,1,1.0,1,98.0,0,2.0,1
+without_template_stopwords,dev,q0217,Q-exact,snake_case,python,find starred_list,python::reference/compound_stmts.rst::p003,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0218,Q-exact,snake_case,python,where is st_reparse_tag documented,python::library/stat.rst::p003,5.0,1,4.0,1,2.0,1,,0,11.0,0
+without_template_stopwords,dev,q0219,Q-exact,snake_case,python,how to use src_dir_fd,python::library/os.rst::p031,1.0,1,1.0,1,1.0,1,6.0,1,1.0,1
+without_template_stopwords,dev,q0220,Q-exact,snake_case,python,how to use protocol_version,python::library/http.server.rst::p001,2.0,1,1.0,1,1.0,1,11.0,0,1.0,1
+without_template_stopwords,dev,q0221,Q-exact,snake_case,python,how to use if_stmt,python::reference/compound_stmts.rst::p001,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0222,Q-exact,snake_case,python,where is print_exception documented,python::library/traceback.rst::p003,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0223,Q-exact,snake_case,python,what does S_IFREG mean,python::library/stat.rst::p001,29.0,0,23.0,0,1.0,1,13.0,0,1.0,1
+without_template_stopwords,dev,q0224,Q-exact,snake_case,python,find ST_NOSUID,python::library/os.rst::p039,1.0,1,1.0,1,1.0,1,,0,9.0,1
+without_template_stopwords,dev,q0225,Q-exact,snake_case,python,find O_APPEND,python::library/os.rst::p014,13.0,0,10.0,1,2.0,1,,0,34.0,0
+without_template_stopwords,dev,q0226,Q-exact,camelCase,python,what does ForwardX11 mean,python::library/configparser.rst::p001,1.0,1,1.0,1,1.0,1,,0,2.0,1
+without_template_stopwords,dev,q0227,Q-exact,camelCase,python,what does logRequests mean,python::library/xmlrpc.server.rst::p000,4.0,1,4.0,1,2.0,1,,0,7.0,1
+without_template_stopwords,dev,q0228,Q-exact,camelCase,python,find HTTPServer,python::library/signal.rst::p011,2.0,1,2.0,1,2.0,1,,0,4.0,1
+without_template_stopwords,dev,q0229,Q-exact,camelCase,python,what does OliveDrab2 mean,python::library/tkinter.ttk.rst::p029,3.0,1,3.0,1,1.0,1,,0,5.0,1
+without_template_stopwords,dev,q0230,Q-exact,camelCase,python,how to use InterpolationSyntaxError,python::library/configparser.rst::p020,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0231,Q-exact,camelCase,python,find BinomialDistribution,python::library/statistics.rst::p015,1.0,1,,0,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0232,Q-exact,camelCase,python,what does basicConfig mean,python::library/logging.rst::p022,16.0,0,14.0,0,2.0,1,,0,33.0,0
+without_template_stopwords,dev,q0233,Q-exact,camelCase,python,where is JSONEncoder documented,python::library/json.rst::p000,7.0,1,19.0,0,5.0,1,2.0,1,2.0,1
+without_template_stopwords,dev,q0234,Q-exact,camelCase,python,what does WeakKeyDictionary mean,python::library/weakref.rst::p000,4.0,1,3.0,1,1.0,1,2.0,1,2.0,1
+without_template_stopwords,dev,q0235,Q-exact,camelCase,python,find ComboboxSelected,python::library/tkinter.ttk.rst::p009,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0236,Q-exact,camelCase,python,find EnumType,python::library/enum.rst::p002,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0237,Q-exact,camelCase,python,what does addLevelName mean,python::library/logging.rst::p024,12.0,0,13.0,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0238,Q-exact,camelCase,python,find SimpleParamSpec,python::reference/compound_stmts.rst::p033,1.0,1,1.0,1,1.0,1,54.0,0,1.0,1
+without_template_stopwords,dev,q0239,Q-exact,camelCase,python,how to use NoOptionError,python::library/configparser.rst::p012,2.0,1,1.0,1,2.0,1,,0,4.0,1
+without_template_stopwords,dev,q0240,Q-exact,camelCase,python,where is ReprEnum documented,python::library/enum.rst::p001,2.0,1,2.0,1,2.0,1,,0,4.0,1
+without_template_stopwords,dev,q0241,Q-exact,acronym,python,find ENOTNAM,python::library/errno.rst::p002,2.0,1,2.0,1,1.0,1,30.0,0,1.0,1
+without_template_stopwords,dev,q0242,Q-exact,acronym,python,how to use CAPITAL,python::library/unicodedata.rst::p001,2.0,1,2.0,1,2.0,1,,0,8.0,1
+without_template_stopwords,dev,q0243,Q-exact,acronym,python,how to use WNOWAIT,python::library/os.rst::p064,2.0,1,2.0,1,2.0,1,,0,15.0,0
+without_template_stopwords,dev,q0244,Q-exact,acronym,python,what does EBADE mean,python::library/errno.rst::p001,26.0,0,27.0,0,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0245,Q-exact,acronym,fastapi,find ECDSA,fastapi::tutorial/security/oauth2-jwt.md::p001,1.0,1,1.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,dev,q0246,Q-exact,acronym,python,what does ENXIO mean,python::library/errno.rst::p000,25.0,0,24.0,0,1.0,1,23.0,0,1.0,1
+without_template_stopwords,dev,q0247,Q-exact,acronym,python,what does EPIPE mean,python::library/signal.rst::p010,13.0,0,13.0,0,1.0,1,21.0,0,1.0,1
+without_template_stopwords,dev,q0248,Q-exact,acronym,python,find SIGSEGV,python::library/signal.rst::p007,21.0,0,14.0,0,3.0,1,96.0,0,5.0,1
+without_template_stopwords,dev,q0249,Q-exact,acronym,python,where is EDEVERR documented,python::library/errno.rst::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0250,Q-exact,acronym,python,where is EINTR documented,python::library/multiprocessing.rst::p037,10.0,1,8.0,1,1.0,1,,0,22.0,0
+without_template_stopwords,dev,q0251,Q-exact,acronym,python,find SIGPROF,python::library/signal.rst::p006,3.0,1,4.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,dev,q0252,Q-exact,acronym,python,how to use VULGAR,python::library/unicodedata.rst::p000,1.0,1,1.0,1,1.0,1,43.0,0,1.0,1
+without_template_stopwords,dev,q0253,Q-exact,acronym,python,how to use EAFP,python::library/os.rst::p024,1.0,1,1.0,1,1.0,1,,0,5.0,1
+without_template_stopwords,dev,q0254,Q-exact,acronym,python,what does FAT32 mean,python::library/os.rst::p037,25.0,0,26.0,0,1.0,1,,0,50.0,0
+without_template_stopwords,dev,q0255,Q-exact,acronym,python,find HPET,python::library/asyncio-platforms.rst::p000,1.0,1,1.0,1,1.0,1,,0,8.0,1
+without_template_stopwords,dev,q0256,Q-exact,path,python,find /dev/null,python::library/os.rst::p059,6.0,1,3.0,1,3.0,1,,0,19.0,0
+without_template_stopwords,dev,q0257,Q-exact,function,python,what does successful() mean,python::library/multiprocessing.rst::p034,,0,,0,23.0,0,,0,,0
+without_template_stopwords,dev,q0258,Q-exact,snake_case,python,where is read_dict documented,python::library/configparser.rst::p015,5.0,1,5.0,1,2.0,1,34.0,0,1.0,1
+without_template_stopwords,dev,q0259,Q-exact,camelCase,python,what does JSONDecodeError mean,python::library/json.rst::p004,17.0,0,15.0,0,3.0,1,48.0,0,3.0,1
+without_template_stopwords,dev,q0260,Q-exact,acronym,python,how to use SIGCLD,python::library/signal.rst::p002,1.0,1,1.0,1,1.0,1,83.0,0,2.0,1
+without_template_stopwords,dev,q0261,Q-exact,path,python,find /dev/tty,python::library/getpass.rst::p000,8.0,1,1.0,1,1.0,1,,0,20.0,0
+without_template_stopwords,dev,q0262,Q-exact,function,python,where is ReadTransport.is_reading() documented,python::library/asyncio-protocol.rst::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0263,Q-exact,snake_case,python,where is field_names documented,python::library/collections.rst::p013,1.0,1,1.0,1,1.0,1,6.0,1,1.0,1
+without_template_stopwords,dev,q0264,Q-exact,camelCase,python,find JSONDecoder,python::library/json.rst::p003,1.0,1,1.0,1,1.0,1,45.0,0,4.0,1
+without_template_stopwords,dev,q0265,Q-exact,acronym,python,find NFKD,python::library/unicodedata.rst::p002,1.0,1,1.0,1,1.0,1,19.0,0,1.0,1
+without_template_stopwords,dev,q0266,Q-exact,path,fastapi,where is /items/next documented,fastapi::advanced/dataclasses.md::p001,29.0,0,1.0,1,1.0,1,44.0,0,4.0,1
+without_template_stopwords,dev,q0267,Q-exact,function,python,find stat.S_ISGID,python::library/os.rst::p025,1.0,1,7.0,1,1.0,1,15.0,0,5.0,1
+without_template_stopwords,dev,q0268,Q-exact,snake_case,python,what does master_read mean,python::library/pty.rst::p001,6.0,1,6.0,1,2.0,1,18.0,0,1.0,1
+without_template_stopwords,dev,q0269,Q-exact,camelCase,python,what does setLogRecordFactory mean,python::library/logging.rst::p017,2.0,1,6.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0270,Q-exact,acronym,python,how to use EJECT,python::library/enum.rst::p008,1.0,1,1.0,1,1.0,1,,0,7.0,1
+without_template_stopwords,test,q0271,Q-exact,status_code,rfc,where is 505 HTTP Version Not Supported documented,rfc::rfc9110.txt::p218,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0272,Q-exact,status_code,rfc,what does 305 Use Proxy mean,rfc::rfc9110.txt::p273,37.0,0,64.0,0,3.0,1,34.0,0,19.0,0
+without_template_stopwords,test,q0273,Q-exact,status_code,rfc,what does 203 Non-Authoritative Information mean,rfc::rfc9110.txt::p184,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0274,Q-exact,status_code,rfc,how to use 408 Request Timeout,rfc::rfc9110.txt::p205,1.0,1,1.0,1,1.0,1,4.0,1,1.0,1
+without_template_stopwords,test,q0275,Q-exact,status_code,rfc,what does 501 (Not Implemented) mean,rfc::rfc9110.txt::p096,4.0,1,10.0,1,2.0,1,14.0,0,2.0,1
+without_template_stopwords,test,q0276,Q-exact,status_code,rfc,how to use status code of 471,rfc::rfc9110.txt::p176,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0277,Q-exact,status_code,rfc,how to use 410 (Gone),rfc::rfc9110.txt::p203,2.0,1,2.0,1,2.0,1,73.0,0,2.0,1
+without_template_stopwords,test,q0278,Q-exact,status_code,rfc,where is 502 Bad Gateway documented,rfc::rfc9110.txt::p216,1.0,1,1.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0279,Q-exact,status_code,rfc,how to use 503 Service Unavailable,rfc::rfc9110.txt::p217,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0280,Q-exact,status_code,rfc,where is 426 Upgrade Required documented,rfc::rfc9110.txt::p214,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0281,Q-exact,status_code,rfc,find 411 Length Required,rfc::rfc9110.txt::p208,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0282,Q-exact,status_code,rfc,find 402 Payment Required,rfc::rfc9110.txt::p202,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0283,Q-exact,status_code,rfc,find 306 status,rfc::rfc9110.txt::p198,1.0,1,1.0,1,1.0,1,5.0,1,1.0,1
+without_template_stopwords,test,q0284,Q-exact,path,python,find /etc/hosts,python::library/pathlib.rst::p002,5.0,1,2.0,1,3.0,1,,0,20.0,0
+without_template_stopwords,test,q0285,Q-exact,path,fastapi,how to use /index-weights/,fastapi::tutorial/body-nested-models.md::p009,2.0,1,1.0,1,1.0,1,14.0,0,4.0,1
+without_template_stopwords,test,q0286,Q-exact,path,python,what does /usr/bin/python mean,python::library/zipapp.rst::p005,1.0,1,2.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0287,Q-exact,path,python,what does /an_absolute_path mean,python::library/pathlib.rst::p003,3.0,1,3.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0288,Q-exact,path,rfc,find /People.html,rfc::rfc9110.txt::p120,5.0,1,1.0,1,1.0,1,52.0,0,10.0,1
+without_template_stopwords,test,q0289,Q-exact,path,fastapi,what does /logs/stream mean,fastapi::tutorial/server-sent-events.md::p004,4.0,1,4.0,1,1.0,1,8.0,1,1.0,1
+without_template_stopwords,test,q0290,Q-exact,path,rfc,where is /hello documented,rfc::rfc9110.txt::p071,,0,4.0,1,2.0,1,,0,,0
+without_template_stopwords,test,q0291,Q-exact,path,rfc,what does /index mean,rfc::rfc9110.txt::p094,,0,3.0,1,2.0,1,,0,,0
+without_template_stopwords,test,q0292,Q-exact,path,fastapi,where is /predict documented,fastapi::advanced/lifespan.md::p003,1.0,1,1.0,1,1.0,1,,0,5.0,1
+without_template_stopwords,test,q0293,Q-exact,path,fastapi,what does /terms/ mean,fastapi::tutorial/metadata.md::p001,68.0,0,5.0,1,2.0,1,,0,130.0,0
+without_template_stopwords,test,q0294,Q-exact,path,fastapi,how to use /profiles/,fastapi::tutorial/request-form-models.md::p003,2.0,1,2.0,1,2.0,1,55.0,0,2.0,1
+without_template_stopwords,test,q0295,Q-exact,path,python,find /file,python::library/optparse.rst::p003,,0,3.0,1,3.0,1,,0,,0
+without_template_stopwords,test,q0296,Q-exact,path,python,where is /path/to/interpreter documented,python::library/zipapp.rst::p008,17.0,0,1.0,1,1.0,1,,0,47.0,0
+without_template_stopwords,test,q0297,Q-exact,path,fastapi,what does /contacts/ mean,fastapi::tutorial/request-form-models.md::p004,5.0,1,5.0,1,1.0,1,4.0,1,1.0,1
+without_template_stopwords,test,q0298,Q-exact,path,python,what does /etc/init.d/reboot mean,python::library/pathlib.rst::p001,1.0,1,3.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,test,q0299,Q-exact,function,python,where is M.noop() documented,python::library/imaplib.rst::p000,18.0,0,8.0,1,2.0,1,,0,41.0,0
+without_template_stopwords,test,q0300,Q-exact,function,python,what does OptionParser.remove_option mean,python::library/optparse.rst::p028,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0301,Q-exact,function,python,what does subprocess.CalledProcessError mean,python::library/subprocess.rst::p001,3.0,1,23.0,0,1.0,1,3.0,1,2.0,1
+without_template_stopwords,test,q0302,Q-exact,function,python,what does ZipInfo.date_time mean,python::library/zipfile.rst::p011,1.0,1,13.0,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0303,Q-exact,function,python,what does email.policy.Policy.cte_type mean,python::library/email.generator.rst::p002,2.0,1,16.0,0,2.0,1,53.0,0,20.0,0
+without_template_stopwords,test,q0304,Q-exact,function,python,how to use arg.imag,python::library/functools.rst::p006,1.0,1,1.0,1,1.0,1,73.0,0,2.0,1
+without_template_stopwords,test,q0305,Q-exact,function,python,how to use email.utils.collapse_rfc2231_value,python::library/email.compat32-message.rst::p007,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0306,Q-exact,function,python,where is test.support.script_helper documented,python::library/test.rst::p013,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0307,Q-exact,function,python,how to use optparse.OptionValues,python::library/optparse.rst::p032,1.0,1,1.0,1,1.0,1,50.0,0,16.0,0
+without_template_stopwords,test,q0308,Q-exact,function,python,find IMAP4.uid,python::library/imaplib.rst::p006,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0309,Q-exact,function,python,find resource.RLIMIT_CORE,python::library/test.rst::p011,2.0,1,2.0,1,1.0,1,,0,15.0,0
+without_template_stopwords,test,q0310,Q-exact,function,python,find s.sendall,python::library/socket.rst::p030,36.0,0,14.0,0,3.0,1,,0,68.0,0
+without_template_stopwords,test,q0311,Q-exact,function,python,how to use Option.TYPED_ACTIONS,python::library/optparse.rst::p039,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0312,Q-exact,function,python,what does p.expanduser() mean,python::library/pathlib.rst::p010,4.0,1,17.0,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0313,Q-exact,function,python,find args.verbose,python::library/optparse.rst::p001,2.0,1,4.0,1,2.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0314,Q-exact,snake_case,python,where is F_OFD_SETLK documented,python::library/fcntl.rst::p000,1.0,1,1.0,1,1.0,1,4.0,1,1.0,1
+without_template_stopwords,test,q0315,Q-exact,snake_case,python,how to use XML_ERROR_SYNTAX,python::library/pyexpat.rst::p011,1.0,1,1.0,1,1.0,1,20.0,0,1.0,1
+without_template_stopwords,test,q0316,Q-exact,snake_case,python,find pass_fds,python::library/subprocess.rst::p005,6.0,1,8.0,1,2.0,1,,0,15.0,0
+without_template_stopwords,test,q0317,Q-exact,snake_case,python,find length_in_bits,python::library/hashlib.rst::p005,1.0,1,1.0,1,1.0,1,13.0,0,1.0,1
+without_template_stopwords,test,q0318,Q-exact,snake_case,python,where is n_sep_by_space documented,python::library/locale.rst::p001,1.0,1,1.0,1,1.0,1,,0,2.0,1
+without_template_stopwords,test,q0319,Q-exact,snake_case,python,what does s_server mean,python::library/test.rst::p012,25.0,0,23.0,0,1.0,1,,0,50.0,0
+without_template_stopwords,test,q0320,Q-exact,snake_case,python,what does ABMON_8 mean,python::library/locale.rst::p002,23.0,0,23.0,0,1.0,1,,0,47.0,0
+without_template_stopwords,test,q0321,Q-exact,snake_case,fastapi,where is credentialed_requests_and_wildcards documented,fastapi::tutorial/cors.md::p001,8.0,1,8.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0322,Q-exact,snake_case,python,how to use refcount_test,python::library/test.rst::p009,1.0,1,1.0,1,1.0,1,5.0,1,1.0,1
+without_template_stopwords,test,q0323,Q-exact,snake_case,python,where is SHUT_WR documented,python::library/socket.rst::p026,6.0,1,6.0,1,2.0,1,,0,14.0,0
+without_template_stopwords,test,q0324,Q-exact,snake_case,python,what does AT_END_LINE mean,python::library/modulefinder.rst::p001,6.0,1,5.0,1,1.0,1,,0,15.0,0
+without_template_stopwords,test,q0325,Q-exact,snake_case,python,what does Z_BEST_COMPRESSION mean,python::library/zlib.rst::p000,29.0,0,28.0,0,2.0,1,2.0,1,2.0,1
+without_template_stopwords,test,q0326,Q-exact,snake_case,python,what does SCM_RIGHTS mean,python::library/socket.rst::p024,17.0,0,15.0,0,3.0,1,,0,35.0,0
+without_template_stopwords,test,q0327,Q-exact,snake_case,python,what does use_errno mean,python::library/ctypes.rst::p024,3.0,1,3.0,1,2.0,1,,0,11.0,0
+without_template_stopwords,test,q0328,Q-exact,snake_case,python,what does c_ulong mean,python::library/ctypes.rst::p004,26.0,0,27.0,0,2.0,1,74.0,0,1.0,1
+without_template_stopwords,test,q0329,Q-exact,camelCase,python,how to use XMLParserType,python::library/pyexpat.rst::p000,1.0,1,1.0,1,1.0,1,12.0,0,1.0,1
+without_template_stopwords,test,q0330,Q-exact,camelCase,fastapi,where is BaseModelV2 documented,fastapi::how-to/migrate-from-pydantic-v1-to-pydantic-v2.md::p003,2.0,1,2.0,1,2.0,1,26.0,0,2.0,1
+without_template_stopwords,test,q0331,Q-exact,camelCase,python,how to use FeedParser,python::library/email.parser.rst::p000,2.0,1,1.0,1,1.0,1,10.0,1,3.0,1
+without_template_stopwords,test,q0332,Q-exact,camelCase,python,what does GetoptError mean,python::library/getopt.rst::p001,3.0,1,3.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0333,Q-exact,camelCase,python,what does EndCdataSectionHandler mean,python::library/pyexpat.rst::p005,30.0,0,28.0,0,2.0,1,21.0,0,2.0,1
+without_template_stopwords,test,q0334,Q-exact,camelCase,python,find CodeType,python::library/sys.monitoring.rst::p007,1.0,1,1.0,1,1.0,1,,0,9.0,1
+without_template_stopwords,test,q0335,Q-exact,camelCase,python,where is msgReader documented,python::library/xmlrpc.client.rst::p010,1.0,1,,0,1.0,1,7.0,1,1.0,1
+without_template_stopwords,test,q0336,Q-exact,camelCase,python,what does LastError mean,python::library/ctypes.rst::p035,13.0,0,13.0,0,1.0,1,,0,25.0,0
+without_template_stopwords,test,q0337,Q-exact,camelCase,python,where is WinSock documented,python::library/socket.rst::p031,1.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0338,Q-exact,camelCase,python,what does PyREPL mean,python::library/asyncio.rst::p000,31.0,0,32.0,0,1.0,1,,0,63.0,0
+without_template_stopwords,test,q0339,Q-exact,camelCase,python,how to use lpCaption,python::library/ctypes.rst::p031,1.0,1,1.0,1,1.0,1,,0,3.0,1
+without_template_stopwords,test,q0340,Q-exact,camelCase,python,find ShareableList,python::library/multiprocessing.shared_memory.rst::p005,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0341,Q-exact,camelCase,python,find ClassVar,python::library/dataclasses.rst::p005,11.0,0,12.0,0,3.0,1,90.0,0,6.0,1
+without_template_stopwords,test,q0342,Q-exact,camelCase,fastapi,what does ReleaseDep mean,fastapi::advanced/lifespan.md::p000,2.0,1,2.0,1,1.0,1,,0,4.0,1
+without_template_stopwords,test,q0343,Q-exact,camelCase,python,what does FormatMessage mean,python::library/exceptions.rst::p006,17.0,0,17.0,0,1.0,1,,0,33.0,0
+without_template_stopwords,test,q0344,Q-exact,acronym,rfc,where is RFC7617 documented,rfc::rfc9110.txt::p124,1.0,1,1.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,test,q0345,Q-exact,acronym,python,what does YESEXPR mean,python::library/locale.rst::p003,15.0,0,16.0,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0346,Q-exact,acronym,rfc,find RFC7232,rfc::rfc9110.txt::p272,21.0,0,19.0,0,3.0,1,10.0,1,3.0,1
+without_template_stopwords,test,q0347,Q-exact,acronym,rfc,where is RFC5646 documented,rfc::rfc9110.txt::p266,17.0,0,17.0,0,3.0,1,74.0,0,4.0,1
+without_template_stopwords,test,q0348,Q-exact,acronym,rfc,how to use RFC6365,rfc::rfc9110.txt::p259,3.0,1,3.0,1,3.0,1,40.0,0,1.0,1
+without_template_stopwords,test,q0349,Q-exact,acronym,rfc,find RFC8336,rfc::rfc9110.txt::p028,7.0,1,9.0,1,2.0,1,66.0,0,2.0,1
+without_template_stopwords,test,q0350,Q-exact,acronym,rfc,find RFC8941,rfc::rfc9110.txt::p264,1.0,1,1.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0351,Q-exact,acronym,rfc,find RFC2774,rfc::rfc9110.txt::p219,4.0,1,6.0,1,2.0,1,76.0,0,2.0,1
+without_template_stopwords,test,q0352,Q-exact,acronym,rfc,what does RFC8288 mean,rfc::rfc9110.txt::p193,27.0,0,26.0,0,1.0,1,,0,55.0,0
+without_template_stopwords,test,q0353,Q-exact,acronym,python,find BCDE,python::library/itertools.rst::p011,11.0,0,14.0,0,1.0,1,,0,25.0,0
+without_template_stopwords,test,q0354,Q-exact,acronym,rfc,what does RFC9110 mean,rfc::rfc9110.txt::p254,37.0,0,32.0,0,3.0,1,61.0,0,3.0,1
+without_template_stopwords,test,q0355,Q-exact,acronym,rfc,where is RFC4648 documented,rfc::rfc9110.txt::p125,1.0,1,1.0,1,1.0,1,92.0,0,3.0,1
+without_template_stopwords,test,q0356,Q-exact,acronym,python,what does QUOTA mean,python::library/imaplib.rst::p005,51.0,0,44.0,0,2.0,1,,0,100.0,0
+without_template_stopwords,test,q0357,Q-exact,acronym,rfc,find RFC7234,rfc::rfc9110.txt::p263,2.0,1,3.0,1,2.0,1,10.0,1,1.0,1
+without_template_stopwords,test,q0358,Q-exact,acronym,python,find DEF1,python::library/itertools.rst::p019,2.0,1,2.0,1,1.0,1,75.0,0,3.0,1
+without_template_stopwords,test,q0359,Q-exact,path,python,how to use /bin/vikings,python::library/subprocess.rst::p006,1.0,1,1.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0360,Q-exact,function,python,where is get_content_subtype() documented,python::library/email.compat32-message.rst::p006,11.0,0,11.0,0,2.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0541,Q-partial,path,python,where is lumberjack documented,python::library/configparser.rst::p005,4.0,1,8.0,1,4.0,1,3.0,1,3.0,1
+without_template_stopwords,dev,q0542,Q-partial,path,python,find dev random,python::library/os.rst::p071,1.0,1,13.0,0,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0543,Q-partial,path,fastapi,what does files file_path mean,fastapi::tutorial/path-params.md::p008,3.0,1,6.0,1,2.0,1,13.0,0,2.0,1
+without_template_stopwords,dev,q0544,Q-partial,path,python,what does proc/pid/ns mean,python::library/os.rst::p007,1.0,1,40.0,0,1.0,1,,0,11.0,0
+without_template_stopwords,dev,q0545,Q-partial,path,python,find proc self fd,python::library/os.rst::p044,6.0,1,,0,7.0,1,,0,21.0,0
+without_template_stopwords,dev,q0546,Q-partial,path,python,what does bin/echo mean,python::library/os.rst::p051,44.0,0,,0,45.0,0,,0,88.0,0
+without_template_stopwords,dev,q0547,Q-partial,path,python,find mbox,python::library/mailbox.rst::p023,4.0,1,,0,4.0,1,23.0,0,5.0,1
+without_template_stopwords,dev,q0548,Q-partial,path,fastapi,find keyword-weights,fastapi::tutorial/extra-models.md::p006,4.0,1,,0,4.0,1,59.0,0,7.0,1
+without_template_stopwords,dev,q0549,Q-partial,path,python,how to use dev/null,python::library/os.rst::p059,3.0,1,,0,4.0,1,,0,12.0,0
+without_template_stopwords,dev,q0550,Q-partial,path,python,what does dev/urandom mean,python::library/os.rst::p072,1.0,1,,0,1.0,1,,0,7.0,1
+without_template_stopwords,dev,q0551,Q-partial,path,fastapi,what does send-notification email mean,fastapi::tutorial/background-tasks.md::p003,4.0,1,27.0,0,4.0,1,,0,36.0,0
+without_template_stopwords,dev,q0552,Q-partial,path,python,find RPC2,python::library/xmlrpc.server.rst::p001,7.0,1,,0,2.0,1,75.0,0,2.0,1
+without_template_stopwords,dev,q0553,Q-partial,path,python,how to use companydata,python::library/collections.rst::p014,1.0,1,,0,1.0,1,6.0,1,1.0,1
+without_template_stopwords,dev,q0554,Q-partial,path,fastapi,how to use items/item_id/ws,fastapi::advanced/websockets.md::p003,2.0,1,2.0,1,2.0,1,,0,34.0,0
+without_template_stopwords,dev,q0555,Q-partial,path,python,where is var/run/syslog documented,python::library/logging.handlers.rst::p012,1.0,1,3.0,1,1.0,1,12.0,0,4.0,1
+without_template_stopwords,dev,q0556,Q-partial,function,python,what does category mean,python::library/unicodedata.rst::p000,19.0,0,22.0,0,18.0,0,,0,42.0,0
+without_template_stopwords,dev,q0557,Q-partial,function,python,what does epsilon mean,python::library/math.rst::p009,13.0,0,,0,15.0,0,,0,30.0,0
+without_template_stopwords,dev,q0558,Q-partial,function,python,find interrupt main,python::library/_thread.rst::p000,11.0,0,11.0,0,13.0,0,61.0,0,8.0,1
+without_template_stopwords,dev,q0559,Q-partial,function,fastapi,what does generator tech mean,fastapi::advanced/generate-clients.md::p000,2.0,1,,0,2.0,1,23.0,0,3.0,1
+without_template_stopwords,dev,q0560,Q-partial,function,python,find prev,python::library/tkinter.ttk.rst::p024,5.0,1,7.0,1,2.0,1,,0,13.0,0
+without_template_stopwords,dev,q0561,Q-partial,function,python,how to use spawnl,python::library/os.rst::p058,2.0,1,2.0,1,2.0,1,32.0,0,4.0,1
+without_template_stopwords,dev,q0562,Q-partial,function,python,find connection_lost,python::library/asyncio-protocol.rst::p004,5.0,1,,0,9.0,1,11.0,0,3.0,1
+without_template_stopwords,dev,q0563,Q-partial,function,python,how to use B,python::library/logging.rst::p014,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0564,Q-partial,function,python,how to use sharedctypes,python::library/multiprocessing.rst::p005,3.0,1,,0,3.0,1,,0,8.0,1
+without_template_stopwords,dev,q0565,Q-partial,function,python,how to use S ISSOCK,python::library/stat.rst::p000,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0566,Q-partial,function,python,how to use proxytype _method_to_typeid_,python::library/multiprocessing.rst::p027,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0567,Q-partial,function,python,where is timerfd gettime documented,python::library/os.rst::p047,,0,,0,,0,7.0,1,15.0,0
+without_template_stopwords,dev,q0568,Q-partial,function,python,where is print list documented,python::library/traceback.rst::p002,48.0,0,47.0,0,56.0,0,4.0,1,4.0,1
+without_template_stopwords,dev,q0569,Q-partial,function,fastapi,where is SQLModel metadata create_all documented,fastapi::tutorial/sql-databases.md::p003,1.0,1,,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0570,Q-partial,function,python,what does extendleft mean,python::library/collections.rst::p007,26.0,0,27.0,0,7.0,1,,0,52.0,0
+without_template_stopwords,dev,q0571,Q-partial,snake_case,python,what does period squared mean,python::library/statistics.rst::p011,,0,,0,,0,16.0,0,33.0,0
+without_template_stopwords,dev,q0572,Q-partial,snake_case,python,how to use set boundary,python::library/email.message.rst::p006,21.0,0,21.0,0,20.0,0,56.0,0,6.0,1
+without_template_stopwords,dev,q0573,Q-partial,snake_case,python,what does weight male mean,python::library/statistics.rst::p016,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0574,Q-partial,snake_case,python,what does log local6 mean,python::library/logging.handlers.rst::p014,5.0,1,5.0,1,5.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0575,Q-partial,snake_case,fastapi,find generate unique id function,fastapi::advanced/generate-clients.md::p005,1.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0576,Q-partial,snake_case,python,where is si code documented,python::library/signal.rst::p008,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0577,Q-partial,snake_case,python,what does for stmt mean,python::reference/compound_stmts.rst::p030,,0,,0,,0,2.0,1,5.0,1
+without_template_stopwords,dev,q0578,Q-partial,snake_case,python,how to use pop source,python::library/shlex.rst::p002,2.0,1,2.0,1,2.0,1,32.0,0,2.0,1
+without_template_stopwords,dev,q0579,Q-partial,snake_case,python,find sched reset on fork,python::library/os.rst::p066,,0,,0,,0,1.0,1,20.0,0
+without_template_stopwords,dev,q0580,Q-partial,snake_case,python,find cgi directories,python::library/http.server.rst::p005,1.0,1,1.0,1,1.0,1,4.0,1,2.0,1
+without_template_stopwords,dev,q0581,Q-partial,snake_case,python,find st reparse tag,python::library/stat.rst::p003,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0582,Q-partial,snake_case,python,where is f ulock documented,python::library/os.rst::p013,,0,,0,,0,1.0,1,6.0,1
+without_template_stopwords,dev,q0583,Q-partial,snake_case,python,how to use readdir r,python::library/os.rst::p033,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,dev,q0584,Q-partial,snake_case,python,how to use signed number,python::reference/compound_stmts.rst::p016,,0,,0,,0,1.0,1,8.0,1
+without_template_stopwords,dev,q0585,Q-partial,snake_case,python,find hit except,python::reference/compound_stmts.rst::p031,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0586,Q-partial,camelCase,python,what does treeview close mean,python::library/tkinter.ttk.rst::p022,3.0,1,3.0,1,3.0,1,2.0,1,2.0,1
+without_template_stopwords,dev,q0587,Q-partial,camelCase,python,where is flushonclose documented,python::library/logging.handlers.rst::p018,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0588,Q-partial,camelCase,python,what does remoteerror mean,python::library/multiprocessing.rst::p031,13.0,0,13.0,0,3.0,1,,0,28.0,0
+without_template_stopwords,dev,q0589,Q-partial,camelCase,python,find addhandler,python::library/logging.rst::p003,3.0,1,2.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,dev,q0590,Q-partial,camelCase,python,find base header,python::library/email.headerregistry.rst::p004,,0,,0,,0,5.0,1,21.0,0
+without_template_stopwords,dev,q0591,Q-partial,camelCase,python,how to use rotatingfilehandler,python::library/logging.handlers.rst::p004,4.0,1,3.0,1,3.0,1,1.0,1,2.0,1
+without_template_stopwords,dev,q0592,Q-partial,camelCase,python,how to use docfilesuite,python::library/doctest.rst::p020,1.0,1,1.0,1,2.0,1,24.0,0,4.0,1
+without_template_stopwords,dev,q0593,Q-partial,camelCase,python,how to use simple type var tuple,python::reference/compound_stmts.rst::p033,,0,,0,,0,59.0,0,111.0,0
+without_template_stopwords,dev,q0594,Q-partial,camelCase,python,what does invalidbase64charactersdefect mean,python::library/email.errors.rst::p001,13.0,0,12.0,0,3.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0595,Q-partial,camelCase,python,what does lastresort mean,python::library/logging.rst::p028,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0596,Q-partial,camelCase,python,what does json encoder mean,python::library/json.rst::p000,11.0,0,11.0,0,17.0,0,1.0,1,1.0,1
+without_template_stopwords,dev,q0597,Q-partial,camelCase,python,find nt event log handler,python::library/logging.handlers.rst::p015,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0598,Q-partial,camelCase,python,how to use levelname,python::library/logging.rst::p023,4.0,1,5.0,1,1.0,1,,0,10.0,1
+without_template_stopwords,dev,q0599,Q-partial,camelCase,python,what does pretty printer mean,python::library/pprint.rst::p003,,0,,0,,0,2.0,1,7.0,1
+without_template_stopwords,dev,q0600,Q-partial,camelCase,python,how to use datagramprotocol,python::library/asyncio-protocol.rst::p000,2.0,1,1.0,1,1.0,1,,0,9.0,1
+without_template_stopwords,dev,q0601,Q-partial,acronym,python,where is hpet documented,python::library/asyncio-platforms.rst::p000,1.0,1,1.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,dev,q0602,Q-partial,acronym,python,find key2,python::reference/compound_stmts.rst::p021,1.0,1,1.0,1,1.0,1,23.0,0,1.0,1
+without_template_stopwords,dev,q0603,Q-partial,acronym,python,where is ebfont documented,python::library/errno.rst::p001,7.0,1,8.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0604,Q-partial,acronym,python,find edom,python::library/errno.rst::p000,2.0,1,2.0,1,1.0,1,8.0,1,1.0,1
+without_template_stopwords,dev,q0605,Q-partial,acronym,python,find estale,python::library/errno.rst::p002,2.0,1,2.0,1,1.0,1,,0,9.0,1
+without_template_stopwords,dev,q0606,Q-partial,acronym,python,where is acid documented,python::library/configparser.rst::p007,1.0,1,1.0,1,1.0,1,,0,4.0,1
+without_template_stopwords,dev,q0607,Q-partial,acronym,python,where is numeral documented,python::library/unicodedata.rst::p001,7.0,1,8.0,1,1.0,1,,0,13.0,0
+without_template_stopwords,dev,q0608,Q-partial,acronym,python,find nntp,python::library/email.rst::p000,13.0,0,13.0,0,2.0,1,,0,27.0,0
+without_template_stopwords,dev,q0609,Q-partial,acronym,python,how to use sigabrt,python::library/signal.rst::p007,4.0,1,2.0,1,2.0,1,12.0,0,1.0,1
+without_template_stopwords,dev,q0610,Q-partial,acronym,rfc,how to use rfc7234,rfc::rfc9111.txt::p047,1.0,1,1.0,1,1.0,1,,0,7.0,1
+without_template_stopwords,dev,q0611,Q-partial,acronym,python,find crimson,python::library/enum.rst::p007,1.0,1,1.0,1,1.0,1,5.0,1,1.0,1
+without_template_stopwords,dev,q0612,Q-partial,acronym,python,how to use sigcld,python::library/signal.rst::p002,1.0,1,1.0,1,1.0,1,83.0,0,2.0,1
+without_template_stopwords,dev,q0613,Q-partial,acronym,python,what does sigprof mean,python::library/signal.rst::p006,29.0,0,28.0,0,7.0,1,,0,58.0,0
+without_template_stopwords,dev,q0614,Q-partial,acronym,python,find wnowait,python::library/os.rst::p064,4.0,1,5.0,1,2.0,1,,0,13.0,0
+without_template_stopwords,dev,q0615,Q-partial,acronym,python,find mmdf,python::library/mailbox.rst::p011,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0616,Q-partial,path,python,where is version documented,python::library/http.server.rst::p001,35.0,0,40.0,0,37.0,0,,0,67.0,0
+without_template_stopwords,dev,q0617,Q-partial,function,python,how to use set threshold,python::library/gc.rst::p001,,0,,0,,0,1.0,1,4.0,1
+without_template_stopwords,dev,q0618,Q-partial,snake_case,python,where is ex nouser documented,python::library/os.rst::p053,,0,,0,,0,23.0,0,46.0,0
+without_template_stopwords,dev,q0619,Q-partial,camelCase,fastapi,where is any of documented,fastapi::tutorial/extra-models.md::p004,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0620,Q-partial,acronym,python,how to use eintr,python::library/multiprocessing.rst::p037,3.0,1,2.0,1,2.0,1,,0,9.0,1
+without_template_stopwords,dev,q0621,Q-partial,path,python,what does log mean,python::library/math.rst::p010,37.0,0,38.0,0,26.0,0,21.0,0,7.0,1
+without_template_stopwords,dev,q0622,Q-partial,function,python,where is doctest testmod documented,python::library/doctest.rst::p034,3.0,1,16.0,0,3.0,1,15.0,0,8.0,1
+without_template_stopwords,dev,q0623,Q-partial,snake_case,python,where is p pgid documented,python::library/os.rst::p062,59.0,0,60.0,0,59.0,0,,0,116.0,0
+without_template_stopwords,dev,q0624,Q-partial,camelCase,python,where is capture warnings documented,python::library/logging.rst::p029,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0625,Q-partial,acronym,python,where is edeverr documented,python::library/errno.rst::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0626,Q-partial,path,python,how to use dev ttyS0,python::library/signal.rst::p009,1.0,1,,0,1.0,1,,0,11.0,0
+without_template_stopwords,dev,q0627,Q-partial,function,python,what does get mean,python::library/collections.rst::p018,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0628,Q-partial,snake_case,python,where is generate next value documented,python::library/enum.rst::p010,,0,,0,,0,24.0,0,50.0,0
+without_template_stopwords,dev,q0629,Q-partial,camelCase,python,what does enum type mean,python::library/enum.rst::p002,2.0,1,2.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0630,Q-partial,acronym,fastapi,how to use ecdsa,fastapi::tutorial/security/oauth2-jwt.md::p001,1.0,1,1.0,1,1.0,1,,0,11.0,0
+without_template_stopwords,test,q0631,Q-partial,status_code,rfc,what does 203 status mean,rfc::rfc9110.txt::p051,10.0,1,25.0,0,2.0,1,,0,34.0,0
+without_template_stopwords,test,q0632,Q-partial,status_code,rfc,what does 410 status mean,rfc::rfc9110.txt::p273,11.0,0,72.0,0,4.0,1,45.0,0,9.0,1
+without_template_stopwords,test,q0633,Q-partial,status_code,rfc,how to use status 505,rfc::rfc9110.txt::p047,5.0,1,2.0,1,2.0,1,,0,47.0,0
+without_template_stopwords,test,q0634,Q-partial,status_code,rfc,what does status 502 mean,rfc::rfc9110.txt::p216,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0635,Q-partial,status_code,rfc,what does code 305 mean,rfc::rfc9110.txt::p198,2.0,1,,0,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0636,Q-partial,status_code,rfc,where is status 402 documented,rfc::rfc9110.txt::p202,1.0,1,1.0,1,1.0,1,8.0,1,2.0,1
+without_template_stopwords,test,q0637,Q-partial,status_code,rfc,what does code 426 mean,rfc::rfc9110.txt::p070,74.0,0,,0,68.0,0,,0,141.0,0
+without_template_stopwords,test,q0638,Q-partial,status_code,rfc,find code 471,rfc::rfc9110.txt::p176,1.0,1,,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0639,Q-partial,status_code,rfc,what does 411 status mean,rfc::rfc9110.txt::p208,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0640,Q-partial,status_code,rfc,find status 501,rfc::rfc9110.txt::p096,3.0,1,2.0,1,2.0,1,75.0,0,10.0,1
+without_template_stopwords,test,q0641,Q-partial,status_code,rfc,how to use code 503,rfc::rfc9110.txt::p217,1.0,1,,0,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0642,Q-partial,status_code,rfc,find code 408,rfc::rfc9110.txt::p205,1.0,1,,0,1.0,1,9.0,1,1.0,1
+without_template_stopwords,test,q0643,Q-partial,path,python,find bin/bash,python::library/pathlib.rst::p001,3.0,1,,0,3.0,1,,0,14.0,0
+without_template_stopwords,test,q0644,Q-partial,path,python,where is bin vikings documented,python::library/subprocess.rst::p006,1.0,1,,0,1.0,1,,0,4.0,1
+without_template_stopwords,test,q0645,Q-partial,path,python,what does etc/hosts mean,python::library/pathlib.rst::p009,2.0,1,3.0,1,2.0,1,,0,10.0,1
+without_template_stopwords,test,q0646,Q-partial,path,fastapi,where is offers documented,fastapi::tutorial/body-nested-models.md::p007,15.0,0,,0,16.0,0,5.0,1,1.0,1
+without_template_stopwords,test,q0647,Q-partial,path,fastapi,how to use api/v1/docs,fastapi::advanced/behind-a-proxy.md::p007,3.0,1,,0,3.0,1,4.0,1,1.0,1
+without_template_stopwords,test,q0648,Q-partial,path,fastapi,where is predict documented,fastapi::advanced/lifespan.md::p003,1.0,1,13.0,0,1.0,1,,0,4.0,1
+without_template_stopwords,test,q0649,Q-partial,path,python,find usr lib libm.dylib,python::library/ctypes.rst::p023,1.0,1,7.0,1,1.0,1,16.0,0,2.0,1
+without_template_stopwords,test,q0650,Q-partial,path,python,find home antoine pathlib,python::library/pathlib.rst::p010,1.0,1,2.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0651,Q-partial,path,python,how to use etc init.d apache2,python::library/pathlib.rst::p005,2.0,1,2.0,1,3.0,1,,0,5.0,1
+without_template_stopwords,test,q0652,Q-partial,path,fastapi,how to use item_id,fastapi::tutorial/bigger-applications.md::p006,10.0,1,7.0,1,7.0,1,62.0,0,19.0,0
+without_template_stopwords,test,q0653,Q-partial,path,fastapi,what does terms mean,fastapi::tutorial/metadata.md::p001,68.0,0,,0,72.0,0,,0,129.0,0
+without_template_stopwords,test,q0654,Q-partial,path,python,where is an_absolute_path documented,python::library/pathlib.rst::p003,1.0,1,,0,1.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0655,Q-partial,path,fastapi,how to use profiles,fastapi::tutorial/request-form-models.md::p003,2.0,1,,0,2.0,1,51.0,0,2.0,1
+without_template_stopwords,test,q0656,Q-partial,path,fastapi,find api v1 app,fastapi::advanced/behind-a-proxy.md::p006,1.0,1,,0,1.0,1,5.0,1,1.0,1
+without_template_stopwords,test,q0657,Q-partial,path,python,find usr share dict words,python::library/secrets.rst::p003,1.0,1,52.0,0,1.0,1,,0,13.0,0
+without_template_stopwords,test,q0658,Q-partial,function,python,what does getmodule mean,python::library/inspect.rst::p007,20.0,0,21.0,0,3.0,1,12.0,0,1.0,1
+without_template_stopwords,test,q0659,Q-partial,function,python,where is n bit_length documented,python::library/stdtypes.rst::p008,1.0,1,8.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0660,Q-partial,function,python,where is iscoroutinefunction documented,python::library/inspect.rst::p005,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0661,Q-partial,function,python,where is getErrorHandler documented,python::library/xml.sax.reader.rst::p002,8.0,1,,0,1.0,1,99.0,0,4.0,1
+without_template_stopwords,test,q0662,Q-partial,function,python,where is Popen3 documented,python::library/subprocess.rst::p025,2.0,1,,0,2.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0663,Q-partial,function,python,find newfunc keywords,python::library/functools.rst::p004,1.0,1,1.0,1,1.0,1,,0,11.0,0
+without_template_stopwords,test,q0664,Q-partial,function,python,find ascii_letters,python::library/http.cookies.rst::p000,11.0,0,,0,3.0,1,,0,23.0,0
+without_template_stopwords,test,q0665,Q-partial,function,python,find IMAP4 stream,python::library/imaplib.rst::p001,7.0,1,2.0,1,6.0,1,5.0,1,7.0,1
+without_template_stopwords,test,q0666,Q-partial,function,python,where is Parser documented,python::library/email.parser.rst::p004,68.0,0,,0,56.0,0,45.0,0,35.0,0
+without_template_stopwords,test,q0667,Q-partial,function,python,how to use other __dict__,python::library/types.rst::p005,4.0,1,,0,7.0,1,47.0,0,1.0,1
+without_template_stopwords,test,q0668,Q-partial,function,python,what does unselect mean,python::library/imaplib.rst::p006,4.0,1,,0,4.0,1,,0,12.0,0
+without_template_stopwords,test,q0669,Q-partial,function,python,where is authobject documented,python::library/imaplib.rst::p002,2.0,1,2.0,1,2.0,1,73.0,0,3.0,1
+without_template_stopwords,test,q0670,Q-partial,function,python,where is sys monitoring DISABLE documented,python::library/sys.monitoring.rst::p006,2.0,1,3.0,1,2.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0671,Q-partial,function,python,find ba args,python::library/inspect.rst::p012,1.0,1,2.0,1,1.0,1,,0,14.0,0
+without_template_stopwords,test,q0672,Q-partial,function,python,find flatten,python::library/itertools.rst::p010,7.0,1,4.0,1,3.0,1,54.0,0,7.0,1
+without_template_stopwords,test,q0673,Q-partial,snake_case,python,how to use abday 4,python::library/locale.rst::p002,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0674,Q-partial,snake_case,python,how to use i squared,python::library/stdtypes.rst::p087,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0675,Q-partial,snake_case,python,what does dt utc mean,python::library/zoneinfo.rst::p001,11.0,0,15.0,0,12.0,0,23.0,0,13.0,0
+without_template_stopwords,test,q0676,Q-partial,snake_case,python,what does rtld local mean,python::library/ctypes.rst::p025,,0,,0,,0,44.0,0,88.0,0
+without_template_stopwords,test,q0677,Q-partial,snake_case,python,where is hv guid broadcast documented,python::library/socket.rst::p008,70.0,0,73.0,0,,0,7.0,1,6.0,1
+without_template_stopwords,test,q0678,Q-partial,snake_case,python,what does short array mean,python::library/ctypes.rst::p022,,0,,0,,0,10.0,1,24.0,0
+without_template_stopwords,test,q0679,Q-partial,snake_case,python,how to use option list,python::library/optparse.rst::p019,48.0,0,45.0,0,48.0,0,5.0,1,11.0,0
+without_template_stopwords,test,q0680,Q-partial,snake_case,python,what does gr passwd mean,python::library/grp.rst::p000,,0,,0,,0,5.0,1,15.0,0
+without_template_stopwords,test,q0681,Q-partial,snake_case,python,how to use check call,python::library/subprocess.rst::p011,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0682,Q-partial,snake_case,python,what does constant name mean,python::library/pyexpat.rst::p011,,0,,0,,0,5.0,1,18.0,0
+without_template_stopwords,test,q0683,Q-partial,snake_case,fastapi,where is signup ts documented,fastapi::python-types.md::p009,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0684,Q-partial,snake_case,python,where is co varargs documented,python::library/inspect.rst::p023,,0,,0,,0,8.0,1,19.0,0
+without_template_stopwords,test,q0685,Q-partial,snake_case,fastapi,what does on event mean,fastapi::reference/fastapi.md::p000,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0686,Q-partial,snake_case,python,where is msg controllen documented,python::library/socket.rst::p016,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0687,Q-partial,snake_case,python,where is sio rcvall documented,python::library/socket.rst::p020,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0688,Q-partial,camelCase,python,what does formaterror mean,python::library/ctypes.rst::p035,14.0,0,14.0,0,4.0,1,,0,30.0,0
+without_template_stopwords,test,q0689,Q-partial,camelCase,rfc,how to use mc manus,rfc::rfc9110.txt::p272,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0690,Q-partial,camelCase,python,what does otherexception mean,python::library/exceptions.rst::p003,3.0,1,3.0,1,2.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0691,Q-partial,camelCase,python,where is bigendianstructure documented,python::library/stdtypes.rst::p060,1.0,1,1.0,1,1.0,1,,0,3.0,1
+without_template_stopwords,test,q0692,Q-partial,camelCase,python,how to use frame type,python::library/types.rst::p003,12.0,0,21.0,0,12.0,0,,0,36.0,0
+without_template_stopwords,test,q0693,Q-partial,camelCase,python,where is myoption documented,python::library/optparse.rst::p038,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0694,Q-partial,camelCase,python,how to use socketkind,python::library/socket.rst::p006,1.0,1,1.0,1,1.0,1,48.0,0,1.0,1
+without_template_stopwords,test,q0695,Q-partial,camelCase,python,what does kencrypt mean,python::library/hashlib.rst::p014,13.0,0,13.0,0,3.0,1,,0,28.0,0
+without_template_stopwords,test,q0696,Q-partial,camelCase,python,where is dwflags documented,python::library/subprocess.rst::p016,1.0,1,1.0,1,1.0,1,35.0,0,1.0,1
+without_template_stopwords,test,q0697,Q-partial,camelCase,python,where is bytes parser documented,python::library/email.parser.rst::p001,15.0,0,11.0,0,14.0,0,2.0,1,2.0,1
+without_template_stopwords,test,q0698,Q-partial,camelCase,fastapi,where is base model v2 documented,fastapi::how-to/migrate-from-pydantic-v1-to-pydantic-v2.md::p003,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0699,Q-partial,camelCase,python,where is warningrecorder documented,python::library/test.rst::p020,5.0,1,5.0,1,1.0,1,6.0,1,1.0,1
+without_template_stopwords,test,q0700,Q-partial,camelCase,python,what does zone info not found error mean,python::library/zoneinfo.rst::p002,8.0,1,8.0,1,8.0,1,1.0,1,2.0,1
+without_template_stopwords,test,q0701,Q-partial,camelCase,python,how to use derived numeric type,python::library/stdtypes.rst::p006,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0702,Q-partial,camelCase,python,how to use win sock,python::library/socket.rst::p031,,0,,0,,0,7.0,1,27.0,0
+without_template_stopwords,test,q0703,Q-partial,acronym,python,how to use dword,python::library/ctypes.rst::p040,1.0,1,1.0,1,1.0,1,,0,8.0,1
+without_template_stopwords,test,q0704,Q-partial,acronym,python,how to use cp437,python::library/zipfile.rst::p006,1.0,1,1.0,1,1.0,1,17.0,0,1.0,1
+without_template_stopwords,test,q0705,Q-partial,acronym,rfc,how to use rfc5646,rfc::rfc9110.txt::p259,2.0,1,2.0,1,2.0,1,30.0,0,2.0,1
+without_template_stopwords,test,q0706,Q-partial,acronym,rfc,what does rfc8941 mean,rfc::rfc9110.txt::p226,3.0,1,2.0,1,1.0,1,,0,6.0,1
+without_template_stopwords,test,q0707,Q-partial,acronym,python,find vartype,python::library/ctypes.rst::p042,1.0,1,1.0,1,1.0,1,,0,5.0,1
+without_template_stopwords,test,q0708,Q-partial,acronym,rfc,what does bcp35 mean,rfc::rfc9110.txt::p019,3.0,1,3.0,1,2.0,1,82.0,0,2.0,1
+without_template_stopwords,test,q0709,Q-partial,acronym,rfc,what does rfc1951 mean,rfc::rfc9110.txt::p079,7.0,1,8.0,1,2.0,1,,0,15.0,0
+without_template_stopwords,test,q0710,Q-partial,acronym,rfc,find rfc1919,rfc::rfc9110.txt::p261,34.0,0,31.0,0,3.0,1,6.0,1,3.0,1
+without_template_stopwords,test,q0711,Q-partial,acronym,rfc,what does rfc8336 mean,rfc::rfc9110.txt::p028,16.0,0,16.0,0,3.0,1,29.0,0,1.0,1
+without_template_stopwords,test,q0712,Q-partial,acronym,python,what does iso8601 mean,python::library/xmlrpc.client.rst::p004,13.0,0,9.0,1,3.0,1,,0,28.0,0
+without_template_stopwords,test,q0713,Q-partial,acronym,rfc,what does rfc2818 mean,rfc::rfc9110.txt::p003,5.0,1,5.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0714,Q-partial,acronym,python,what does cmpfunc mean,python::library/ctypes.rst::p018,2.0,1,2.0,1,2.0,1,,0,4.0,1
+without_template_stopwords,test,q0715,Q-partial,acronym,rfc,how to use rfc8288,rfc::rfc9110.txt::p263,2.0,1,2.0,1,2.0,1,,0,4.0,1
+without_template_stopwords,test,q0716,Q-partial,acronym,python,where is yesexpr documented,python::library/locale.rst::p003,9.0,1,9.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0717,Q-partial,acronym,rfc,how to use rfc2978,rfc::rfc9110.txt::p262,2.0,1,2.0,1,2.0,1,23.0,0,1.0,1
+without_template_stopwords,test,q0718,Q-partial,path,python,where is path/to/interpreter documented,python::library/zipapp.rst::p008,17.0,0,,0,17.0,0,,0,45.0,0
+without_template_stopwords,test,q0719,Q-partial,function,python,find memoryview tolist,python::library/stdtypes.rst::p059,4.0,1,4.0,1,4.0,1,2.0,1,3.0,1
+without_template_stopwords,test,q0720,Q-partial,snake_case,python,where is xml error undeclaring prefix documented,python::library/pyexpat.rst::p012,1.0,1,2.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0746,Q-paraphrase,path,python,sending log messages to a local or remote Unix syslog daemon,python::library/logging.handlers.rst::p012,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0747,Q-paraphrase,path,fastapi,combining Python dataclasses with type annotations for nested request structures,fastapi::advanced/dataclasses.md::p002,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0748,Q-paraphrase,path,fastapi,scheduling an asynchronous notification job to run after returning a response,fastapi::tutorial/background-tasks.md::p001,11.0,0,10.0,1,12.0,0,21.0,0,5.0,1
+without_template_stopwords,dev,q0749,Q-paraphrase,path,python,non-blocking operating system flags for drawing cryptographic random bytes,python::library/os.rst::p072,54.0,0,78.0,0,57.0,0,3.0,1,11.0,0
+without_template_stopwords,dev,q0750,Q-paraphrase,path,python,walking directory trees using file descriptors while skipping bytecode folders,python::library/os.rst::p044,7.0,1,7.0,1,7.0,1,14.0,0,5.0,1
+without_template_stopwords,dev,q0751,Q-paraphrase,function,python,sharing mutable state across separate processes via proxy server objects,python::library/multiprocessing.rst::p026,4.0,1,4.0,1,4.0,1,11.0,0,6.0,1
+without_template_stopwords,dev,q0752,Q-paraphrase,function,python,metaclass responsible for configuring special methods on enumeration classes,python::library/enum.rst::p002,33.0,0,30.0,0,36.0,0,4.0,1,12.0,0
+without_template_stopwords,dev,q0753,Q-paraphrase,function,python,listing directory entries as bytes or strings using an open directory descriptor,python::library/os.rst::p027,3.0,1,2.0,1,3.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0754,Q-paraphrase,function,python,data structure carrying event metadata created automatically on each log call,python::library/logging.rst::p016,2.0,1,2.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0755,Q-paraphrase,function,python,module providing constants and membership checks for seven-bit characters,python::library/curses.ascii.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0756,Q-paraphrase,snake_case,python,interpreting subprocess exit codes when closing spawned process pipes,python::library/os.rst::p056,10.0,1,14.0,0,10.0,1,2.0,1,5.0,1
+without_template_stopwords,dev,q0757,Q-paraphrase,snake_case,python,macOS-specific low-level file open flags for synchronous writes and symlinks,python::library/os.rst::p015,13.0,0,12.0,0,13.0,0,1.0,1,4.0,1
+without_template_stopwords,dev,q0758,Q-paraphrase,snake_case,python,pretty-printing nested package metadata fetched from PyPI in JSON format,python::library/pprint.rst::p005,10.0,1,19.0,0,13.0,0,1.0,1,3.0,1
+without_template_stopwords,dev,q0759,Q-paraphrase,snake_case,python,capturing syntax error offsets and compiler messages from an exception object,python::library/traceback.rst::p005,2.0,1,2.0,1,2.0,1,1.0,1,2.0,1
+without_template_stopwords,dev,q0760,Q-paraphrase,snake_case,python,handling trailing NUL bytes in syslog daemon messages across protocol versions,python::library/logging.handlers.rst::p013,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0761,Q-paraphrase,camelCase,python,table of formatting placeholders available on log record instances,python::library/logging.rst::p019,17.0,0,16.0,0,17.0,0,,0,45.0,0
+without_template_stopwords,dev,q0762,Q-paraphrase,camelCase,python,minimal example of sections and key-value pairs in an INI configuration file,python::library/configparser.rst::p001,1.0,1,1.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,dev,q0763,Q-paraphrase,camelCase,python,converting structured log records into human-readable formatted strings,python::library/logging.rst::p011,4.0,1,5.0,1,4.0,1,3.0,1,1.0,1
+without_template_stopwords,dev,q0764,Q-paraphrase,camelCase,python,spawning a child worker process and checking whether it is still running,python::library/multiprocessing.rst::p011,,0,,0,,0,4.0,1,38.0,0
+without_template_stopwords,dev,q0765,Q-paraphrase,camelCase,python,defining custom widget layout specifications in themed Tkinter styles,python::library/tkinter.ttk.rst::p027,2.0,1,3.0,1,2.0,1,3.0,1,2.0,1
+without_template_stopwords,dev,q0766,Q-paraphrase,acronym,python,standard integer error code constants borrowed from Linux C headers,python::library/errno.rst::p000,1.0,1,1.0,1,1.0,1,6.0,1,2.0,1
+without_template_stopwords,dev,q0767,Q-paraphrase,acronym,python,reading passwords silently from the terminal and obtaining the current username,python::library/getpass.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0768,Q-paraphrase,acronym,python,socket error constants for unsupported protocols and transport endpoints,python::library/errno.rst::p002,15.0,0,12.0,0,15.0,0,3.0,1,4.0,1
+without_template_stopwords,dev,q0769,Q-paraphrase,snake_case,python,object representing a single stack frame with filename and line coordinates,python::library/traceback.rst::p007,1.0,1,1.0,1,1.0,1,3.0,1,1.0,1
+without_template_stopwords,dev,q0770,Q-paraphrase,camelCase,python,low-level callback-based event loop abstractions for network protocols,python::library/asyncio-protocol.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0771,Q-paraphrase,status_code,rfc,header telling a client how long to wait when a server is temporarily down,rfc::rfc9110.txt::p122,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0772,Q-paraphrase,status_code,rfc,HTTP response code reserved for future billing use alongside forbidden access,rfc::rfc9110.txt::p202,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0773,Q-paraphrase,status_code,rfc,response indicating a transforming proxy altered the origin server payload,rfc::rfc9110.txt::p184,2.0,1,2.0,1,2.0,1,2.0,1,2.0,1
+without_template_stopwords,test,q0774,Q-paraphrase,status_code,rfc,response when request syntax is valid but semantic instructions cannot be processed,rfc::rfc9110.txt::p214,2.0,1,2.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0775,Q-paraphrase,path,fastapi,accepting a JSON request body with arbitrary unknown dictionary keys,fastapi::tutorial/body-nested-models.md::p009,1.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0776,Q-paraphrase,path,fastapi,streaming server-sent events from a synchronous generator endpoint without blocking,fastapi::tutorial/server-sent-events.md::p002,,0,,0,,0,14.0,0,40.0,0
+without_template_stopwords,test,q0777,Q-paraphrase,path,rfc,header mechanism for switching an existing HTTP connection to another protocol,rfc::rfc9110.txt::p070,2.0,1,3.0,1,3.0,1,3.0,1,2.0,1
+without_template_stopwords,test,q0778,Q-paraphrase,path,python,legacy shell execution wrappers that lack modern exception safety guarantees,python::library/subprocess.rst::p026,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0779,Q-paraphrase,path,fastapi,implementing OAuth2 password flow using bearer tokens in FastAPI,fastapi::tutorial/security/first-steps.md::p004,8.0,1,8.0,1,7.0,1,1.0,1,3.0,1
+without_template_stopwords,test,q0780,Q-paraphrase,function,python,inspecting which registered single-dispatch implementation handles a given type,python::library/functools.rst::p007,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0781,Q-paraphrase,function,python,comparison table mapping legacy os filesystem functions to object-oriented path methods,python::library/pathlib.rst::p023,9.0,1,12.0,0,11.0,0,1.0,1,3.0,1
+without_template_stopwords,test,q0782,Q-paraphrase,function,python,declaring non-integer C return types when calling shared library functions,python::library/ctypes.rst::p009,91.0,0,84.0,0,,0,7.0,1,16.0,0
+without_template_stopwords,test,q0783,Q-paraphrase,function,python,iterator recipe implementing discrete signal convolution and moving averages,python::library/itertools.rst::p013,18.0,0,17.0,0,29.0,0,2.0,1,3.0,1
+without_template_stopwords,test,q0784,Q-paraphrase,function,python,timeout validation when establishing an IMAP mail server connection,python::library/imaplib.rst::p004,6.0,1,4.0,1,6.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0785,Q-paraphrase,snake_case,python,checking substring membership with the in operator and formatting strings,python::library/stdtypes.rst::p030,2.0,1,2.0,1,2.0,1,2.0,1,2.0,1
+without_template_stopwords,test,q0786,Q-paraphrase,snake_case,python,standard library module for higher-order operations on callable objects,python::library/functools.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0787,Q-paraphrase,snake_case,python,context managers in the test suite for temporarily capturing standard streams,python::library/test.rst::p007,3.0,1,3.0,1,3.0,1,3.0,1,1.0,1
+without_template_stopwords,test,q0788,Q-paraphrase,snake_case,python,Linux socket option to bind using a numeric network interface index,python::library/socket.rst::p007,3.0,1,3.0,1,3.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0789,Q-paraphrase,snake_case,python,walking directories with pathlib while skipping compiled cache folders,python::library/pathlib.rst::p016,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0790,Q-paraphrase,camelCase,python,historical table of future language features and when they became permanent,python::library/__future__.rst::p001,1.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0791,Q-paraphrase,camelCase,python,operating system exception hierarchy mapped to non-blocking socket error codes,python::library/exceptions.rst::p011,16.0,0,15.0,0,17.0,0,1.0,1,3.0,1
+without_template_stopwords,test,q0792,Q-paraphrase,camelCase,python,flexible low-level class for spawning and managing child OS processes,python::library/subprocess.rst::p005,91.0,0,,0,77.0,0,76.0,0,42.0,0
+without_template_stopwords,test,q0793,Q-paraphrase,camelCase,python,Windows-only process startup configuration object and standard handle options,python::library/subprocess.rst::p016,2.0,1,2.0,1,2.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0794,Q-paraphrase,camelCase,python,automatically releasing shared memory blocks across worker processes via a context manager,python::library/multiprocessing.shared_memory.rst::p004,13.0,0,13.0,0,13.0,0,7.0,1,8.0,1
+without_template_stopwords,test,q0795,Q-paraphrase,acronym,python,specifying parameter direction flags when building foreign function wrappers,python::library/ctypes.rst::p031,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0804,Q-control,,fastapi,what are the concepts behind python types intro,fastapi::python-types.md::p000,2.0,1,2.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0806,Q-control,,fastapi,explain try the websockets with dependencies,fastapi::advanced/websockets.md::p005,25.0,0,,0,25.0,0,17.0,0,10.0,1
+without_template_stopwords,dev,q0807,Q-control,,fastapi,how does bigger errors - crashes work,fastapi::deployment/concepts.md::p007,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0809,Q-control,,python,what are the concepts behind boolean type - bool,python::library/stdtypes.rst::p013,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0810,Q-control,,python,explain logging --- logging facility for python,python::library/logging.rst::p001,77.0,0,61.0,0,76.0,0,62.0,0,33.0,0
+without_template_stopwords,test,q0813,Q-control,,python,what are the concepts behind printf-style string formatting,python::library/stdtypes.rst::p041,4.0,1,4.0,1,4.0,1,7.0,1,4.0,1
+without_template_stopwords,test,q0815,Q-control,,python,overview of string methods,python::library/stdtypes.rst::p037,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0816,Q-control,,rfc,explain content negotiation fields,rfc::rfc9110.txt::p143,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0818,Q-control,,fastapi,what are the concepts behind why use password hashing,fastapi::tutorial/security/oauth2-jwt.md::p002,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0819,Q-control,,python,what are the concepts behind printf-style bytes formatting,python::library/stdtypes.rst::p056,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0824,Q-control,,fastapi,"overview of unlimited ""plug-ins""",fastapi::features.md::p005,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0825,Q-control,,rfc,what are the concepts behind single part,rfc::rfc9110.txt::p189,,0,,0,,0,25.0,0,50.0,0
+without_template_stopwords,dev,q0826,Q-control,,python,explain distutils --- building and installing python modules,python::library/distutils.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0828,Q-control,,fastapi,what are the concepts behind what is a process,fastapi::deployment/concepts.md::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0831,Q-control,,fastapi,explain resource utilization,fastapi::deployment/concepts.md::p016,,0,,0,,0,58.0,0,92.0,0
+without_template_stopwords,test,q0834,Q-control,,python,overview of inspect --- inspect live objects,python::library/inspect.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0835,Q-control,,fastapi,explain previous steps before starting,fastapi::deployment/concepts.md::p013,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0837,Q-control,,rfc,how does field lines and combined field value work,rfc::rfc9110.txt::p033,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0840,Q-control,,rfc,explain processing trailer fields,rfc::rfc9110.txt::p054,2.0,1,2.0,1,2.0,1,1.0,1,2.0,1
+without_template_stopwords,test,q0842,Q-control,,python,"what are the concepts behind boolean operations --- and, or, not",python::library/stdtypes.rst::p002,1.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0845,Q-control,,python,how does synchronization between processes work,python::library/multiprocessing.rst::p006,,0,,0,,0,77.0,0,132.0,0
+without_template_stopwords,dev,q0847,Q-control,,fastapi,overview of dataclasses in nested data structures,fastapi::advanced/dataclasses.md::p003,2.0,1,2.0,1,2.0,1,3.0,1,2.0,1
+without_template_stopwords,dev,q0850,Q-control,,fastapi,what are the concepts behind example tools to restart automatically,fastapi::deployment/concepts.md::p008,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0853,Q-control,,python,explain mailcap --- mailcap file handling,python::library/mailcap.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0854,Q-control,,rfc,explain control data,rfc::rfc9110.txt::p048,,0,,0,,0,,0,,0
+without_template_stopwords,test,q0856,Q-control,,python,explain sndhdr --- determine type of sound file,python::library/sndhdr.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0857,Q-control,,rfc,overview of cache poisoning,rfc::rfc9111.txt::p043,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0859,Q-control,,fastapi,overview of how to - recipes,fastapi::how-to/index.md::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0861,Q-control,,rfc,how does disclosure of product information work,rfc::rfc9110.txt::p243,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0866,Q-control,,rfc,explain message transformations,rfc::rfc9110.txt::p069,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0868,Q-control,,fastapi,what are the concepts behind the time to answer helps the attackers,fastapi::advanced/security/http-basic-auth.md::p003,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0869,Q-control,,rfc,explain protection spaces,rfc::rfc9110.txt::p249,1.0,1,1.0,1,1.0,1,2.0,1,1.0,1
+without_template_stopwords,test,q0871,Q-control,,rfc,explain weak versus strong,rfc::rfc9110.txt::p088,4.0,1,4.0,1,4.0,1,8.0,1,4.0,1
+without_template_stopwords,test,q0873,Q-control,,python,explain generator types,python::library/stdtypes.rst::p018,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0874,Q-control,,fastapi,overview of timing attacks,fastapi::advanced/security/http-basic-auth.md::p002,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0875,Q-control,,python,how does asyncore --- asynchronous socket handler work,python::library/asyncore.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0878,Q-control,,python,how does tag options work,python::library/tkinter.ttk.rst::p021,19.0,0,18.0,0,18.0,0,1.0,1,2.0,1
+without_template_stopwords,test,q0886,Q-control,,rfc,how does establishing a protection space (realm) work,rfc::rfc9110.txt::p128,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0887,Q-control,,fastapi,explain testing dependencies with overrides,fastapi::advanced/testing-dependencies.md::p000,2.0,1,1.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0888,Q-control,,python,what are the concepts behind notes on availability,python::library/intro.rst::p002,2.0,1,3.0,1,2.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0890,Q-control,,python,what are the concepts behind prettyprinter objects,python::library/pprint.rst::p004,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0891,Q-control,,python,what are the concepts behind item options,python::library/tkinter.ttk.rst::p020,9.0,1,9.0,1,10.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0894,Q-control,,python,overview of except clause,python::reference/compound_stmts.rst::p005,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0895,Q-control,,rfc,how does trailer fields work,rfc::rfc9110.txt::p052,3.0,1,3.0,1,3.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0905,Q-control,,rfc,what are the concepts behind request directives,rfc::rfc9111.txt::p028,6.0,1,7.0,1,6.0,1,1.0,1,2.0,1
+without_template_stopwords,test,q0908,Q-control,,fastapi,what are the concepts behind advanced user guide,fastapi::advanced/index.md::p000,3.0,1,3.0,1,3.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0909,Q-control,,rfc,how does byte ranges work,rfc::rfc9110.txt::p167,3.0,1,3.0,1,3.0,1,1.0,1,2.0,1
+without_template_stopwords,test,q0910,Q-control,,rfc,how does authenticating clients to proxies work,rfc::rfc9110.txt::p132,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0911,Q-control,,python,explain text sequence type --- str,python::library/stdtypes.rst::p027,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0912,Q-control,,fastapi,overview of examples of previous steps strategies,fastapi::deployment/concepts.md::p014,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,test,q0913,Q-control,,rfc,what are the concepts behind proactive negotiation,rfc::rfc9110.txt::p137,,0,,0,,0,,0,,0
+without_template_stopwords,dev,q0916,Q-control,,python,overview of pipes --- interface to shell pipelines,python::library/pipes.rst::p000,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0919,Q-control,,python,how does tab identifiers work,python::library/tkinter.ttk.rst::p014,15.0,0,15.0,0,17.0,0,7.0,1,6.0,1
+without_template_stopwords,test,q0920,Q-control,,rfc,what are the concepts behind idempotent methods,rfc::rfc9110.txt::p098,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+without_template_stopwords,dev,q0921,Q-control,,python,what are the concepts behind thread safety,python::library/logging.rst::p021,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1

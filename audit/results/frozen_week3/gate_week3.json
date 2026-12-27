@@ -1,0 +1,179 @@
+{
+  "config_sha256": "bbfc71c5a928d5be7811c2a99d4d2363c5677b843097cb1d9fec57be8a8931c3",
+  "primary_candidate": "E6_E2-dual_I2_k20",
+  "e1_ctrl_r10": 0.7333,
+  "candidates": {
+    "E6_E2-dual_I2_k20": {
+      "ctrl_r10": 0.7333,
+      "ctrl_reg_pp": 0.0,
+      "rejected_by_5pp_rule": false,
+      "vs_E4_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7891,
+        "mean_b": 0.5795,
+        "diff": 0.2096,
+        "ci_low": 0.1651,
+        "ci_high": 0.2558,
+        "excludes_zero": true
+      },
+      "vs_E2dual_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7891,
+        "mean_b": 0.7272,
+        "diff": 0.062,
+        "ci_low": 0.0274,
+        "ci_high": 0.0971,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_ndcg10": {
+        "n": 90,
+        "mean_a": 0.7614,
+        "mean_b": 0.6319,
+        "diff": 0.1295,
+        "ci_low": 0.0689,
+        "ci_high": 0.1937,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_hw_ndcg10": {
+        "n": 32,
+        "mean_a": 0.9454,
+        "mean_b": 0.8775,
+        "diff": 0.0679,
+        "ci_low": 0.0167,
+        "ci_high": 0.1297,
+        "excludes_zero": true
+      },
+      "clause_b_met": true,
+      "beats_E2dual_sig": true
+    },
+    "E6_E2-dual_I2_k60": {
+      "ctrl_r10": 0.7667,
+      "ctrl_reg_pp": -3.33,
+      "rejected_by_5pp_rule": false,
+      "vs_E4_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7749,
+        "mean_b": 0.5795,
+        "diff": 0.1954,
+        "ci_low": 0.1484,
+        "ci_high": 0.2433,
+        "excludes_zero": true
+      },
+      "vs_E2dual_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7749,
+        "mean_b": 0.7272,
+        "diff": 0.0478,
+        "ci_low": 0.0108,
+        "ci_high": 0.0852,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_ndcg10": {
+        "n": 90,
+        "mean_a": 0.7548,
+        "mean_b": 0.6319,
+        "diff": 0.1229,
+        "ci_low": 0.0561,
+        "ci_high": 0.1931,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_hw_ndcg10": {
+        "n": 32,
+        "mean_a": 0.9364,
+        "mean_b": 0.8775,
+        "diff": 0.0589,
+        "ci_low": 0.01,
+        "ci_high": 0.1198,
+        "excludes_zero": true
+      },
+      "clause_b_met": true,
+      "beats_E2dual_sig": true
+    },
+    "E6_E1_I2_k60": {
+      "ctrl_r10": 0.7667,
+      "ctrl_reg_pp": -3.33,
+      "rejected_by_5pp_rule": false,
+      "vs_E4_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7603,
+        "mean_b": 0.5795,
+        "diff": 0.1807,
+        "ci_low": 0.1373,
+        "ci_high": 0.2258,
+        "excludes_zero": true
+      },
+      "vs_E2dual_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.7603,
+        "mean_b": 0.7272,
+        "diff": 0.0331,
+        "ci_low": -0.0065,
+        "ci_high": 0.0727,
+        "excludes_zero": false
+      },
+      "vs_E2dual_Qpartial_ndcg10": {
+        "n": 90,
+        "mean_a": 0.7464,
+        "mean_b": 0.6319,
+        "diff": 0.1145,
+        "ci_low": 0.0506,
+        "ci_high": 0.1813,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_hw_ndcg10": {
+        "n": 32,
+        "mean_a": 0.9462,
+        "mean_b": 0.8775,
+        "diff": 0.0688,
+        "ci_low": 0.0167,
+        "ci_high": 0.1307,
+        "excludes_zero": true
+      },
+      "clause_b_met": true,
+      "beats_E2dual_sig": false
+    },
+    "E7_E1_w0.4_0.3_0.3": {
+      "ctrl_r10": 0.7667,
+      "ctrl_reg_pp": -3.33,
+      "rejected_by_5pp_rule": false,
+      "vs_E4_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.8051,
+        "mean_b": 0.5795,
+        "diff": 0.2255,
+        "ci_low": 0.1726,
+        "ci_high": 0.2812,
+        "excludes_zero": true
+      },
+      "vs_E2dual_IDQ_ndcg10": {
+        "n": 205,
+        "mean_a": 0.8051,
+        "mean_b": 0.7272,
+        "diff": 0.0779,
+        "ci_low": 0.0378,
+        "ci_high": 0.1194,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_ndcg10": {
+        "n": 90,
+        "mean_a": 0.8334,
+        "mean_b": 0.6319,
+        "diff": 0.2015,
+        "ci_low": 0.1274,
+        "ci_high": 0.2799,
+        "excludes_zero": true
+      },
+      "vs_E2dual_Qpartial_hw_ndcg10": {
+        "n": 32,
+        "mean_a": 0.9447,
+        "mean_b": 0.8775,
+        "diff": 0.0673,
+        "ci_low": 0.0115,
+        "ci_high": 0.1342,
+        "excludes_zero": true
+      },
+      "clause_b_met": true,
+      "beats_E2dual_sig": true
+    }
+  }
+}

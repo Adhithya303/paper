@@ -1,0 +1,57 @@
+from docx import Document
+from pathlib import Path
+from copy import deepcopy
+from analysis_audit import *
+r['I2']=json.loads((w/'standalone_ranks.json').read_text())
+def hits(s,kind):
+ return {k for k,v in qs.items() if v['query_type']==kind and rank(k,s)<=10}
+assert len(hits(full,'Q-partial')-hits(pair,'Q-partial'))==19 and hits(pair,'Q-partial')<=hits(full,'Q-partial')
+assert hits(full,'Q-paraphrase')==hits(pair,'Q-paraphrase') and len(hits(full,'Q-paraphrase'))==22
+for name in ['Anonymous','Camera_Ready']:
+ d=Document(name+'_Author_Led.docx')
+ p=d.paragraphs
+ if name=='Camera_Ready':p.insert(1,None)
+ def put(i,t):
+  j=p[i]
+  j.runs[0].text=t
+  for u in j.runs[1:]:u.text=''
+ put(3,'Abstract—A developer who remembers only part of an API name may search for it as several words. We tested whether indexing these variants separately helps a search system that already preserves identifiers in BM25. On 90 generated partial queries over 4,467 passages, adding an identifier list to lexical–dense fusion brought 19 more targets into the top ten and raised nDCG@10 from 0.5328 to 0.7614. On 25 paraphrases, both systems retrieved the same 22 targets in the top ten, but the score fell from 0.6936 to 0.5989. Weighted fusion scored 0.8367 on partial queries and 0.4809 on paraphrases. These results measure recovery of a designated passage under query-generation rules that overlap with the index.')
+ put(6,'A search for “what does 203 status mean” puts the designated RFC passage at rank 2 with identifier-aware BM25. Combining that list with dense search moves the passage to rank 15. Adding an explicit identifier match returns it to rank 2. In this example, the third list recovers a result that the lexical system had already found.')
+ put(7,'BM25 rewards shared terms [1], while a dense retriever can match different descriptions of the same operation [2]. A query such as “find flatten” gives the retriever little context to distinguish a function name from an ordinary verb. In our test, adding identifier evidence moved the target down two places.')
+ put(8,'These examples raise two questions. How often does the extra list bring a missed passage into view? When the passage is already visible, does it move closer to the top? We examine both outcomes with a cutoff of ten passages.')
+ put(9,'We make three comparisons.')
+ put(10,'1) We add an identifier list to a fixed lexical–dense pair at two values of the rank fusion constant.')
+ put(11,'2) We compare the standalone index with fused rankings on fragments, exact symbols, paraphrases and controls.')
+ put(12,'3) We vary the wording, encoder and matching rules, then check how much the estimates depend on the source pages sampled.')
+ put(14,'Lexical retrieval. BM25 uses term frequency, document frequency and document length [1]. The choice of terms comes first. For example, indexing timerfd_gettime as one term preserves the original spelling. A query containing the two words “timerfd gettime” may need a second representation to reach the same passage.')
+ put(15,'Dense retrieval and fusion. A dual encoder maps questions and passages into a common vector space [2]. Reciprocal Rank Fusion (RRF) combines positions in ranked lists [3]. This distinction matters for the present experiment. A passage can lose rank after fusion even if its BM25 score stays exactly the same.')
+ put(16,'Query-dependent retrieval. Posokhov et al. vary sparse and dense contributions with the query [4]. Adaptive-RAG uses estimated question complexity to select a retrieval strategy [5]. Earlier work on multimodal search also examined query-dependent fusion [6]. We keep the combination rule fixed across query types so that its failures remain visible.')
+ put(17,'Identifier retrieval. Comparisons of embedding search and grep in code collections [7] and work on BM25 under fixed tokenization [8] motivate a stronger lexical control. A comparison against default BM25 alone would confound the effect of changing tokenization with that of adding a separate index.')
+ put(18,'Evaluation design. BEIR documents the competitiveness of BM25 across different collections [9]. Generated queries can extend a benchmark [10], although a generator that splits symbols in the same way as the index may favor that index. Hill et al. [11] evaluate the words obtained by splitting identifiers. We ask where the resulting query places the source passage.')
+ put(26,'We assign each passage one identifier and reuse it in the lexical index, vector index and symbol postings (Fig. 1). This passage identifier serves as the join key for fusion. A symbol such as timerfd_gettime plays a different role. It is a search term and may point to several passages.')
+ put(29,'We first fuse the BM25 and dense lists to obtain the two-channel baseline (Pair). We then reuse those lists and add the ranking from the identifier channel (I2) to obtain E6. At a given fusion constant, the only input that changes is the I2 list.')
+ put(31,'We apply the same tokenizer to queries and passages within each BM25 run. E1 lowercases the text and removes English stopwords and common terms from the query templates. E2 replaces each detected symbol with its normalized key and applies ordinary word tokenization to the surrounding text.')
+ put(32,'E2-dual retains the key and also tokenizes the original symbol. This preserves words separated by punctuation when the default tokenizer can recover them. The additional I2 rules handle other boundaries, including transitions between lowercase and uppercase letters.')
+ put(35,'Encoding passages separately allows the same vectors to serve many queries, as in Sentence-BERT [13]. We loaded the cached passage vectors in corpus order and encoded the test queries locally. Both matched runs used the same dense results.')
+ put(36,'A separate ablation omits the dense list and fuses only E2-dual and I2. It tests whether the context supplied by the encoder helps when a query consists mainly of a symbol fragment.')
+ put(38,'The extractor recognizes HTTP status codes, paths, function names, snake_case and camelCase expressions, acronyms and configuration names. Each match retains its surface spelling and a normalized key. Keeping both lets the index distinguish a direct symbol match from a match obtained by changing the spelling.')
+ put(39,'On 60 development passages the extractor produced 58 true positives, three false positives and one false negative (precision 0.9508, recall 0.9831, F1 0.9667). The phrase “Return status_code=201 when a new user was created” accounts for two errors. The extractor missed the key status_code and supplied an HTTP 201 key that the annotation did not request. We used these cases during development, so they provide a diagnostic check only.')
+ put(40,'For each normalized key, an inverted list records the passages containing it. We collect distinct query keys and sum their weights for each matching passage. Direct matches receive full weight. A match through an alias receives half weight.')
+ put(44,'For timerfd_gettime, the underscore rule stores “timerfd gettime” as an alias. The query processor removes stopwords and checks sequences of one to five adjacent remaining tokens. It can therefore retrieve the two-word form without requiring the user to remember the separator.')
+ put(53,'When I2 returns an empty list, E6 and Pair give identical rankings at matched k. A nonempty list can also leave the first result unchanged. We count these two events separately when testing negative probes.')
+ put(55,'All systems search the same collection of FastAPI pages, CPython documentation and three IETF RFCs. The page split determines which queries belong to each evaluation set. It does not remove test passages from the index.')
+ put(59,'Templates supply the wording of exact queries. For partial queries, the generator also transforms the identifier. Several transformations resemble the aliases in Table I. We therefore report these queries separately from paraphrases written by an LLM after reading target excerpts and from conceptual controls based on topic templates.')
+ put(68,'We matched each of the 928 query records to its passage and checked the page assignment. The 235 test queries point to 199 passages on 55 of the 98 reserved pages. No test string occurs verbatim in training or development. We checked the recorded hashes of the manifest, queries, split and configuration. Because earlier baseline runs used test queries, we treat subsequent comparisons as exploratory.')
+ put(89,'For a query about a status code, two sections may explain the same response. Only the section used to create the query earns credit. We therefore interpret a miss as a failure to recover the designated source. It need not mean that a reader would find no useful answer.')
+ put(90,'An LLM generated 32 additional partial queries, 60 contextual queries and 20 RFC queries from target excerpts. The stress test takes 20 of the 32 partial queries and pairs each original with five variants. The resulting 120 rows represent 20 underlying information needs.')
+ put(114,'For RQ3, Pair and E6 both retrieved the same 22 of 25 paraphrase targets in the top ten. The difference in nDCG@10, −0.0947 [−0.1801, −0.0239], therefore reflects changes in rank. On controls the difference was −0.0123 [−0.0369, 0.0000]. With ten contributing pages and no prespecified margin, the data cannot establish noninferiority.')
+ put(135,'The ordering of E5-I2 and E6 changes with the mix of queries. Across the 180 exact and partial queries, E5-I2 averaged 0.8288 and E6 averaged 0.8156. Including the 25 paraphrases reversed the ordering. E6 then led by 0.0571 [0.0116, 0.1028]. This sensitivity matters because the benchmark fixes the number of queries in each group.')
+ put(136,'For the 90 partial queries, Pair found 68 targets in the top ten. E6 kept all 68 there and recovered 19 of the remaining 22. The gain in coverage did not guarantee a better rank for each hit. In Fig. 2, “find flatten” moved from rank 3 to rank 5.')
+ put(137,'A follow-up study could ask developers to record a recent search before seeing any candidate passage. Assessors could then judge a shuffled pool of results from all systems. Comparing those judgments with source recovery would show how often a nominal miss still answers the question.')
+ put(139,'The generator sees the desired passage before forming the query. A developer who remembers only part of a symbol may omit different characters or use a synonym absent from the documentation. Changing the case or spelling of a generated query cannot reproduce this uncertainty about what to ask.')
+ put(140,'The page bootstrap groups queries that share a source, but all resamples still come from the same collection. The eight comparisons in Table XVII were grouped after the experiments. The available records do not establish prospective registration.')
+ put(144,'On generated partial queries, adding identifier matches to lexical–dense fusion recovered 19 additional targets in the top ten at k = 20. On paraphrases the same change lowered the average discounted score without changing which targets reached the top ten. Weighted fusion had the highest observed partial score (0.8367). E6 scored higher than weighted fusion on paraphrases and controls. Choosing between them requires evidence about the searches developers actually make.')
+ for j in p[143:150]:
+  j.paragraph_format.keep_together=True
+  j.paragraph_format.keep_with_next=j is not p[149]
+ d.save(name+'_Reviewed.docx')

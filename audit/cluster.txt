@@ -1,0 +1,82 @@
+IDQ_pooled E6_E2-dual_I2_k20 RRF_E2-dual_E3_k20 49 0.1568 [0.1272 0.1909]
+python 129 0.1734
+fastapi 22 0.0784
+rfc 54 0.1492
+IDQ_pooled E6_E2-dual_I2_k20 E2-dual 49 0.062 [0.0314 0.1071]
+IDQ_pooled positive_E6 positive_pair 49 0.1433 [0.1127 0.1856]
+Q-partial E6_E2-dual_I2_k20 RRF_E2-dual_E3_k20 36 0.2286 [0.182  0.2935]
+python 58 0.2682
+fastapi 10 0.1199
+rfc 22 0.1737
+Q-partial E6_E2-dual_I2_k20 E2-dual 36 0.1295 [0.0683 0.2208]
+Q-partial positive_E6 positive_pair 36 0.2215 [0.1685 0.2993]
+Q-paraphrase E6_E2-dual_I2_k20 RRF_E2-dual_E3_k20 16 -0.0947 [-0.1975 -0.0258]
+python 17 -0.0863
+fastapi 3 -0.2625
+rfc 5 -0.0226
+Q-paraphrase E6_E2-dual_I2_k20 E2-dual 16 0.0999 [0.008  0.1935]
+Q-paraphrase positive_E6 positive_pair 16 -0.0947 [-0.1975 -0.0258]
+Q-control E6_E2-dual_I2_k20 RRF_E2-dual_E3_k20 10 -0.0123 [-0.0395  0.    ]
+python 10 -0.0369
+fastapi 5 0.0
+rfc 15 0.0
+Q-control E6_E2-dual_I2_k20 E2-dual 10 0.0246 [-0.0168  0.1845]
+Q-control positive_E6 positive_pair 10 -0.0123 [-0.0395  0.    ]
+Q-exact E6_E2-dual_I2_k20 RRF_E2-dual_E3_k20 35 0.1549 [0.1098 0.1953]
+python 54 0.1533
+fastapi 9 0.1459
+rfc 27 0.1612
+Q-exact E6_E2-dual_I2_k20 E2-dual 35 -0.0161 [-0.0474  0.0099]
+Q-exact positive_E6 positive_pair 35 0.1313 [0.0861 0.1795]
+q0631 what does 203 status mean [2, 15, 2]
+q0632 what does 410 status mean [3, 6, 3]
+q0633 how to use status 505 [2, 19, 3]
+q0636 where is status 402 documented [1, 2, 1]
+q0637 what does code 426 mean [4, 11, 2]
+q0640 find status 501 [2, 9, 3]
+q0643 find bin/bash [3, 7, 2]
+q0644 where is bin vikings documented [1, 2, 1]
+q0645 what does etc/hosts mean [1, 8, 1]
+q0648 where is predict documented [1, 3, 1]
+q0649 find usr lib libm.dylib [1, 2, 1]
+q0651 how to use etc init.d apache2 [2, 3, 2]
+q0652 how to use item_id [2, 9, 3]
+q0657 find usr share dict words [1, 7, 1]
+q0663 find newfunc keywords [1, 6, 1]
+q0664 find ascii_letters [3, 6, 3]
+q0665 find IMAP4 stream [6, 7, 4]
+q0666 where is Parser documented [32, 31, 2]
+q0667 how to use other __dict__ [4, 4, 3]
+q0668 what does unselect mean [1, 2, 1]
+q0669 where is authobject documented [3, 3, 2]
+q0671 find ba args [1, 6, 1]
+q0672 find flatten [3, 3, 5]
+q0673 how to use abday 4 [101, 101, 3]
+q0674 how to use i squared [101, 101, 3]
+q0675 what does dt utc mean [10, 16, 1]
+q0676 what does rtld local mean [101, 84, 6]
+q0677 where is hv guid broadcast documented [101, 15, 4]
+q0678 what does short array mean [75, 10, 4]
+q0679 how to use option list [18, 4, 2]
+q0680 what does gr passwd mean [101, 10, 1]
+q0681 how to use check call [101, 101, 17]
+q0682 what does constant name mean [101, 19, 2]
+q0683 where is signup ts documented [101, 101, 3]
+q0684 where is co varargs documented [101, 14, 1]
+q0686 where is msg controllen documented [101, 101, 6]
+q0687 where is sio rcvall documented [101, 101, 5]
+q0689 how to use mc manus [77, 101, 3]
+q0691 where is bigendianstructure documented [1, 4, 3]
+q0692 how to use frame type [8, 18, 1]
+q0695 what does kencrypt mean [1, 2, 1]
+q0701 how to use derived numeric type [71, 101, 9]
+q0702 how to use win sock [101, 21, 1]
+q0703 how to use dword [1, 2, 1]
+q0706 what does rfc8941 mean [2, 6, 2]
+q0708 what does bcp35 mean [2, 3, 2]
+q0709 what does rfc1951 mean [1, 7, 3]
+q0712 what does iso8601 mean [1, 5, 6]
+q0714 what does cmpfunc mean [1, 2, 1]
+q0715 how to use rfc8288 [2, 6, 2]
+q0718 where is path/to/interpreter documented [4, 13, 2]
+q0719 find memoryview tolist [4, 3, 2]

@@ -1,0 +1,1 @@
+The authors led the research design, selected the FastAPI, CPython and IETF documentation for the corpus, implemented the retrieval pipeline and ran the experiments. They reviewed the results across query types, interpreted the trade-offs between standalone identifier matching and hybrid retrieval, and took responsibility for the findings reported in this paper.

@@ -1,4 +1,4 @@
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 env/
@@ -17,6 +17,28 @@ data/
 
 # Cached dense embedding matrices (regenerated on run)
 results/cache/
+*.npy
+
+# Generated manuscript drafts, rendered PDFs, page-preview images & Word lock files
+~$*
+*.docx
+*.pdf
+*.png
+
+# Packaged archives & temporary packaging/check directories
+*.zip
+check_package/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
 
 # OS & editor files
 .DS_Store

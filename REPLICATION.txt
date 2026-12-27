@@ -1,0 +1,13 @@
+Extract into a separate working copy of commit 2443860. Keep the original results directory for comparison. Use Python 3.11 with the project requirements. The figure script additionally needs matplotlib. The manuscript builder uses python-docx and the original Identifier_Aware_Retrieval_Revised (1).docx in the parent directory.
+
+Copy the repository benchmark, corpus, channels, extraction, splits, data/rfc and results/frozen_week3 directories to matching paths under audit. Copy frozen_config.json into audit and copy the other experiment scripts into audit/experiments without replacing the two corrected scripts. Place available passage vector caches under audit/results/cache or allow the baseline and robustness scripts to generate them. Provide the two model weights and RFC texts. From the project root in PowerShell run
+
+$env:PYTHONHASHSEED=42
+$env:OMP_NUM_THREADS=4
+python audit/extraction/eval_extractor.py
+foreach ($name in 'run_baselines','tune_dev','run_test_once','run_week4','run_c9_control','step3_neg_fix') { python "audit/experiments/$name.py"; if ($LASTEXITCODE) { throw $name } }
+python verify.py
+python analysis_audit.py
+python figures.py
+
+The supplied numeric tables and narrative refer to this recorded run. Check verification output and compare new measurements before rebuilding with revise.py. The Word builder retains specific verified values in prose and several tables. Rebuilding the manuscript is optional.

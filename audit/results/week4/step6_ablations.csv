@@ -1,0 +1,11 @@
+ablation,IDQ_nDCG@10,Q-partial_nDCG@10,Q-paraphrase_nDCG@10,Q-control_nDCG@10,IDQ_drop,Q-partial_drop,flag
+FULL_E6_E2-dual_I2_k20,0.7891,0.7614,0.5989,0.6585,0.0,0.0,baseline
+"remove_dense (RRF E2-dual+I2, k=20)",0.7671,0.7914,0.2915,0.4577,-0.022,0.0299,active (hurts paraphrase/control)
+no_drop_braces,0.7882,0.7592,0.5989,0.6585,-0.001,-0.0022,active
+no_drop_leading_slash,0.7813,0.7435,0.5989,0.6585,-0.0079,-0.0179,active
+no_drop_parens,0.7905,0.76,0.6001,0.6585,0.0013,-0.0015,active
+no_case_insensitive,0.7653,0.701,0.6119,0.6462,-0.0238,-0.0604,active
+no_status_shorthand,0.7861,0.7544,0.5989,0.6585,-0.0031,-0.007,active
+no_snake_space,0.7551,0.6838,0.5989,0.6585,-0.0341,-0.0776,active
+no_camel_split,0.7733,0.7248,0.6006,0.6585,-0.0159,-0.0367,active
+no_dotted_fold,0.7872,0.7571,0.5989,0.6585,-0.0019,-0.0044,active

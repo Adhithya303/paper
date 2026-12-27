@@ -1,0 +1,16 @@
+passages=786 candidates=512 queries=50
+type_counts={'path': 12, 'function': 12, 'snake_camel': 11, 'acronym': 9, 'status_code': 6}
+e1_misses=7 closed_by_e2=2 closure=0.2857 e2_regressions=5
+e2_misses_total=10
+[supplementary] E2dual closes 0/7 E1 misses; E2dual regressions=2
+queries missed by ALL configs=5
+bm25s_version=0.2.14
+
+                n  E1_recall@10  E2_recall@10  E1_nDCG@10  E2_nDCG@10  E2dual_recall@10  E2dual_nDCG@10
+slice                                                                                                  
+overall      50.0        0.8600        0.8000      0.6814      0.6275            0.8200          0.6468
+acronym       9.0        0.7778        0.7778      0.5994      0.5849            0.7778          0.6652
+function     12.0        0.6667        0.8333      0.4682      0.5357            0.5833          0.3745
+path         12.0        1.0000        0.8333      0.8566      0.6295            1.0000          0.7257
+snake_camel  11.0        1.0000        0.8182      0.8755      0.7727            1.0000          0.8874
+status_code   6.0        0.8333        0.6667      0.5248      0.6052            0.6667          0.5645

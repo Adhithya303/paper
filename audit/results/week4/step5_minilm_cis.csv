@@ -1,0 +1,16 @@
+slice,comparison,n,mean_a,mean_b,diff,ci_low,ci_high,excludes_zero,p_uncorrected
+IDQ_pooled,E6_k20(MiniLM) vs E4,205,0.7796,0.5498,0.2299,0.1842,0.2768,True,0.0001
+IDQ_pooled,E6_k20(MiniLM) vs E2-dual,205,0.7796,0.7272,0.0525,0.012,0.0943,True,0.012899
+IDQ_pooled,E6_k20(MiniLM) vs E1,205,0.7796,0.6809,0.0988,0.0575,0.1419,True,0.0001
+Q-exact,E6_k20(MiniLM) vs E4,90,0.8434,0.5894,0.254,0.1862,0.3241,True,0.0001
+Q-exact,E6_k20(MiniLM) vs E2-dual,90,0.8434,0.8858,-0.0425,-0.0843,-0.0009,True,0.054295
+Q-exact,E6_k20(MiniLM) vs E1,90,0.8434,0.7807,0.0627,0.008,0.1192,True,0.029997
+Q-partial,E6_k20(MiniLM) vs E4,90,0.7752,0.4736,0.3016,0.2363,0.3713,True,0.0001
+Q-partial,E6_k20(MiniLM) vs E2-dual,90,0.7752,0.6319,0.1433,0.0715,0.2184,True,0.0002
+Q-partial,E6_k20(MiniLM) vs E1,90,0.7752,0.6188,0.1563,0.0866,0.2293,True,0.0002
+Q-paraphrase,E6_k20(MiniLM) vs E4,25,0.5663,0.6814,-0.1151,-0.199,-0.044,True,0.005699
+Q-paraphrase,E6_k20(MiniLM) vs E2-dual,25,0.5663,0.499,0.0673,-0.0396,0.1701,False,0.222178
+Q-paraphrase,E6_k20(MiniLM) vs E1,25,0.5663,0.5451,0.0212,-0.0996,0.136,False,0.727227
+Q-control,E6_k20(MiniLM) vs E4,30,0.6831,0.6831,0.0,0.0,0.0,False,1.0
+Q-control,E6_k20(MiniLM) vs E2-dual,30,0.6831,0.6339,0.0493,-0.0023,0.1062,False,0.117988
+Q-control,E6_k20(MiniLM) vs E1,30,0.6831,0.6339,0.0493,-0.0023,0.1062,False,0.117988

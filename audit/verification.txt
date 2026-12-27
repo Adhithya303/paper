@@ -1,0 +1,22 @@
+PASS split membership, target pages, overlap, stress IDs, manifest, queries and RFC hashes
+PASS 40 system/slice combinations x four metrics from retained rankings
+PASS 10 matched contrasts and intervals
+PASS Holm step-down adjustment
+baseline_metrics.csv 100 rows 0 changed
+bootstrap_cis.csv 80 rows 0 changed
+per_query_without_template_stopwords.csv 465 rows 0 changed
+per_query_with_template_stopwords.csv 465 rows 0 changed
+bootstrap_cis.csv 126 rows 15 changed
+dev_configs.csv 56 rows 22 changed
+test_metrics.csv 84 rows 5 changed
+step1_independent_cis.csv 10 rows 0 changed
+step1_independent_metrics.csv 35 rows 0 changed
+step2_stress_test.csv 24 rows 0 changed
+step4_rfc_transfer_cis.csv 8 rows 0 changed
+step4_rfc_transfer_metrics.csv 28 rows 0 changed
+step5_minilm_cis.csv 15 rows 0 changed
+step5_minilm_metrics.csv 25 rows 0 changed
+step6_ablations.csv 10 rows 0 changed
+step7_holm_bonferroni.csv 8 rows 0 changed
+bge_small_corpus_embs.npy (4467, 384) 459b51d60405cf7bd38dc01bc9e39c73b9f269e6b465879f71591ec15c86429b
+minilm_l6_v2_corpus_embs.npy (4467, 384) 5d66a657f491d6ba7a7676d6b346375a29972f4c937778d5295c7857183232b4

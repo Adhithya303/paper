@@ -1,0 +1,9 @@
+claim_id,comparison,n,mean_a,mean_b,diff,ci_low,ci_high,excludes_zero,p_uncorrected,p_holm,sig_uncorrected_0.05,sig_holm_0.05
+C1,"E6_k20 vs E4 (Frozen Test IDQ, BGE)",205,0.7891,0.5795,0.2096,0.1651,0.2558,True,0.0001,0.0008,True,True
+C2,"E6_k20 vs E2-dual (Frozen Test IDQ, BGE)",205,0.7891,0.7272,0.062,0.0274,0.0971,True,0.0005,0.003,True,True
+C3,"E6_k20 vs E2-dual (Frozen Test Q-partial, BGE)",90,0.7614,0.6319,0.1295,0.0689,0.1937,True,0.0001,0.0008,True,True
+C4,"E6_k20 vs E2-dual (Independent Partial, n=60)",60,0.8122,0.76,0.0522,-0.0205,0.1234,False,0.168383,0.647536,False,False
+C5,"E6_k20 vs E4 (Independent Partial, n=60)",60,0.8122,0.8505,-0.0382,-0.0913,0.0133,False,0.161884,0.647536,False,False
+C6,"E6_k20 vs E2-dual (RFC Transfer, n=20)",20,0.9262,0.9315,-0.0054,-0.0923,0.0881,False,1.0,1.0,False,False
+C7,"E6_k20 vs E2-dual (Frozen Test IDQ, MiniLM)",205,0.7796,0.7272,0.0525,0.012,0.0943,True,0.012899,0.064495,True,False
+C8,"E6_k20 vs E1 (Frozen Test Q-control, BGE — non-inferiority)",30,0.6585,0.6339,0.0246,-0.0369,0.0861,False,0.681832,1.0,False,False

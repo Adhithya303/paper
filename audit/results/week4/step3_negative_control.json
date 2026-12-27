@@ -1,0 +1,463 @@
+{
+  "n": 30,
+  "i2_firing_count": 26,
+  "i2_firing_rate": 0.8667,
+  "top1_fuzzy_match_count": 0,
+  "top1_fuzzy_match_rate": 0.0,
+  "top1_changed_vs_e4_count": 13,
+  "top1_changed_vs_e4_rate": 0.4333,
+  "details": [
+    {
+      "query_id": "neg_01",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 499",
+      "invented_distinctive_parts": [
+        "499"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 4,
+      "e4_top1": "rfc::rfc9110.txt::p113",
+      "e6_top1": "fastapi::advanced/behind-a-proxy.md::p002",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_02",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 461",
+      "invented_distinctive_parts": [
+        "461"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 39,
+      "e4_top1": "fastapi::tutorial/handling-errors.md::p000",
+      "e6_top1": "python::library/http.client.rst::p000",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_03",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 519",
+      "invented_distinctive_parts": [
+        "519"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 4,
+      "e4_top1": "rfc::rfc9110.txt::p217",
+      "e6_top1": "python::library/os.rst::p061",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_04",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 478",
+      "invented_distinctive_parts": [
+        "478"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 53,
+      "e4_top1": "rfc::rfc9110.txt::p205",
+      "e6_top1": "rfc::rfc9110.txt::p205",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_05",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 532",
+      "invented_distinctive_parts": [
+        "532"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 4,
+      "e4_top1": "python::library/http.rst::p002",
+      "e6_top1": "python::library/http.rst::p002",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_06",
+      "id_type": "status_code",
+      "invented_identifier": "HTTP 444",
+      "invented_distinctive_parts": [
+        "444"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 1,
+      "e4_top1": "fastapi::release-notes.md::p322",
+      "e6_top1": "fastapi::release-notes.md::p322",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_07",
+      "id_type": "function",
+      "invented_identifier": "fastapi.mount_quantum()",
+      "invented_distinctive_parts": [
+        "quantum"
+      ],
+      "i2_fired": false,
+      "i2_n_docs": 0,
+      "e4_top1": "fastapi::advanced/sub-applications.md::p000",
+      "e6_top1": "fastapi::advanced/sub-applications.md::p000",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_08",
+      "id_type": "function",
+      "invented_identifier": "os.path.znormalize()",
+      "invented_distinctive_parts": [
+        "znormalize"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 2,
+      "e4_top1": "python::library/pathlib.rst::p022",
+      "e6_top1": "python::library/pathlib.rst::p022",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_09",
+      "id_type": "function",
+      "invented_identifier": "asyncio.wait_quorum()",
+      "invented_distinctive_parts": [
+        "quorum"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 1,
+      "e4_top1": "python::library/asyncio-task.rst::p000",
+      "e6_top1": "python::library/asyncio-task.rst::p000",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_10",
+      "id_type": "function",
+      "invented_identifier": "hashlib.blake9x()",
+      "invented_distinctive_parts": [
+        "blake9x"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 1,
+      "e4_top1": "python::library/hashlib.rst::p011",
+      "e6_top1": "python::library/hashlib.rst::p011",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_11",
+      "id_type": "function",
+      "invented_identifier": "socket.set_warp_opt()",
+      "invented_distinctive_parts": [
+        "warp"
+      ],
+      "i2_fired": false,
+      "i2_n_docs": 0,
+      "e4_top1": "python::library/asyncio-protocol.rst::p017",
+      "e6_top1": "python::library/socket.rst::p000",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_12",
+      "id_type": "function",
+      "invented_identifier": "ctypes.load_nebula()",
+      "invented_distinctive_parts": [
+        "nebula"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 2,
+      "e4_top1": "python::library/ctypes.rst::p023",
+      "e6_top1": "python::library/ctypes.rst::p023",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_13",
+      "id_type": "function",
+      "invented_identifier": "Path.is_portal()",
+      "invented_distinctive_parts": [
+        "portal"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 2,
+      "e4_top1": "python::library/os.path.rst::p003",
+      "e6_top1": "python::library/os.path.rst::p003",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_14",
+      "id_type": "function",
+      "invented_identifier": "itertools.hyperzip()",
+      "invented_distinctive_parts": [
+        "hyperzip"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 4,
+      "e4_top1": "python::library/itertools.rst::p000",
+      "e6_top1": "python::library/email.iterators.rst::p000",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_15",
+      "id_type": "path",
+      "invented_identifier": "/v9/telemetry/warp/{zone}",
+      "invented_distinctive_parts": [
+        "warp"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 6,
+      "e4_top1": "fastapi::advanced/opentelemetry.md::p005",
+      "e6_top1": "fastapi::how-to/custom-request-and-route.md::p002",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_16",
+      "id_type": "path",
+      "invented_identifier": "/internal/flux/capacitor",
+      "invented_distinctive_parts": [
+        "flux",
+        "capacitor"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 3,
+      "e4_top1": "fastapi::tutorial/security/simple-oauth2.md::p000",
+      "e6_top1": "fastapi::advanced/security/oauth2-scopes.md::p021",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_17",
+      "id_type": "path",
+      "invented_identifier": "/api/v7/quasar/{orbit_id}",
+      "invented_distinctive_parts": [
+        "quasar",
+        "orbit"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 46,
+      "e4_top1": "fastapi::release-notes.md::p315",
+      "e6_top1": "fastapi::release-notes.md::p242",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_18",
+      "id_type": "path",
+      "invented_identifier": "/sys/proc/hyperion",
+      "invented_distinctive_parts": [
+        "hyperion"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 45,
+      "e4_top1": "python::library/platform.rst::p004",
+      "e6_top1": "python::library/multiprocessing.rst::p001",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_19",
+      "id_type": "path",
+      "invented_identifier": "/graphql/v9/chronos",
+      "invented_distinctive_parts": [
+        "chronos"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 22,
+      "e4_top1": "fastapi::release-notes.md::p059",
+      "e6_top1": "fastapi::release-notes.md::p059",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_20",
+      "id_type": "path",
+      "invented_identifier": "/metrics/tachyon/dump",
+      "invented_distinctive_parts": [
+        "tachyon"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 10,
+      "e4_top1": "fastapi::advanced/opentelemetry.md::p000",
+      "e6_top1": "fastapi::advanced/opentelemetry.md::p000",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_21",
+      "id_type": "snake_case",
+      "invented_identifier": "MAX_HYPER_RETRIES",
+      "invented_distinctive_parts": [
+        "hyper"
+      ],
+      "i2_fired": false,
+      "i2_n_docs": 0,
+      "e4_top1": "python::library/test.rst::p006",
+      "e6_top1": "python::library/test.rst::p006",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_22",
+      "id_type": "snake_case",
+      "invented_identifier": "enable_flux_cache",
+      "invented_distinctive_parts": [
+        "flux"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 43,
+      "e4_top1": "rfc::rfc9111.txt::p041",
+      "e6_top1": "rfc::rfc9110.txt::p017",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_23",
+      "id_type": "snake_case",
+      "invented_identifier": "socket_warp_timeout",
+      "invented_distinctive_parts": [
+        "warp"
+      ],
+      "i2_fired": false,
+      "i2_n_docs": 0,
+      "e4_top1": "python::library/asyncio-eventloop.rst::p010",
+      "e6_top1": "python::library/asyncio-eventloop.rst::p010",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_24",
+      "id_type": "snake_case",
+      "invented_identifier": "pydantic_astral_mode",
+      "invented_distinctive_parts": [
+        "astral"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 2,
+      "e4_top1": "fastapi::release-notes.md::p198",
+      "e6_top1": "fastapi::release-notes.md::p198",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_25",
+      "id_type": "snake_case",
+      "invented_identifier": "uvicorn_photon_workers",
+      "invented_distinctive_parts": [
+        "photon"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 3,
+      "e4_top1": "fastapi::deployment/server-workers.md::p003",
+      "e6_top1": "fastapi::deployment/server-workers.md::p003",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_26",
+      "id_type": "snake_case",
+      "invented_identifier": "ssl_quantum_ciphers",
+      "invented_distinctive_parts": [
+        "quantum"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 21,
+      "e4_top1": "python::library/ssl.rst::p032",
+      "e6_top1": "python::library/ssl.rst::p024",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_27",
+      "id_type": "acronym",
+      "invented_identifier": "QTPX",
+      "invented_distinctive_parts": [
+        "qtpx"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 1,
+      "e4_top1": "rfc::rfc9110.txt::p001",
+      "e6_top1": "rfc::rfc9110.txt::p001",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_28",
+      "id_type": "acronym",
+      "invented_identifier": "ZGRPC",
+      "invented_distinctive_parts": [
+        "zgrpc"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 12,
+      "e4_top1": "fastapi::editor-support.md::p001",
+      "e6_top1": "fastapi::how-to/extending-openapi.md::p000",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_29",
+      "id_type": "acronym",
+      "invented_identifier": "XASN9",
+      "invented_distinctive_parts": [
+        "xasn9"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 1,
+      "e4_top1": "python::library/ssl.rst::p032",
+      "e6_top1": "python::library/ssl.rst::p032",
+      "top1_changed_vs_e4": false,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    },
+    {
+      "query_id": "neg_30",
+      "id_type": "acronym",
+      "invented_identifier": "VQLB",
+      "invented_distinctive_parts": [
+        "vqlb"
+      ],
+      "i2_fired": true,
+      "i2_n_docs": 99,
+      "e4_top1": "fastapi::deployment/docker.md::p017",
+      "e6_top1": "fastapi::advanced/behind-a-proxy.md::p003",
+      "top1_changed_vs_e4": true,
+      "top1_fuzzy_match_parts": [],
+      "top1_fuzzy_match": false
+    }
+  ]
+}

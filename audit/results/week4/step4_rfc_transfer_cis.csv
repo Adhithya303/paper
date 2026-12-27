@@ -1,0 +1,9 @@
+slice,comparison,n,mean_a,mean_b,diff,ci_low,ci_high,excludes_zero,p_uncorrected
+combined,E6_k20 vs E2-dual,20,0.9262,0.9315,-0.0054,-0.0923,0.0881,False,1.0
+combined,E6_k20 vs E4,20,0.9262,0.9815,-0.0554,-0.1292,0.0185,False,0.378462
+rfc9110.txt,E6_k20 vs E2-dual,8,0.9077,0.8914,0.0164,-0.1384,0.1875,False,1.0
+rfc9110.txt,E6_k20 vs E4,8,0.9077,1.0,-0.0923,-0.2307,0.0,False,0.50345
+rfc9111.txt,E6_k20 vs E2-dual,6,0.9385,1.0,-0.0615,-0.1845,0.0,False,1.0
+rfc9111.txt,E6_k20 vs E4,6,0.9385,1.0,-0.0615,-0.1845,0.0,False,1.0
+rfc9457.txt,E6_k20 vs E2-dual,6,0.9385,0.9167,0.0218,-0.1845,0.25,False,1.0
+rfc9457.txt,E6_k20 vs E4,6,0.9385,0.9385,0.0,-0.1845,0.1845,False,1.0

@@ -1,0 +1,51 @@
+qid,id_type,identifier,id_df,query,relevant_pid,relevant_page,e1_rank,e1_hit10,e1_ndcg10,e2_rank,e2_hit10,e2_ndcg10,e2dual_rank,e2dual_hit10,e2dual_ndcg10,e1_top1_pid,e2_top1_pid,e1_query_tokens,e2_query_tokens
+q00,status_code,HTTP 404,0,what does HTTP 404 mean,9,advanced/additional-responses.md,45,0.0,0.0,25.0,0.0,0.0,65,0.0,0.0,246,246,what does http 404 mean,what does http_404 mean
+q01,status_code,HTTP 202,1,find HTTP 202,528,tutorial/background-tasks.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,528,528,find http 202,find http_202
+q02,status_code,HTTP 401,2,what does HTTP 401 mean,283,how-to/authentication-error-status-code.md,3,1.0,0.5,15.0,0.0,0.0,11,0.0,0.0,246,246,what does http 401 mean,what does http_401 mean
+q03,status_code,HTTP 400,1,where is HTTP 400 documented,92,advanced/request-body-limits.md,7,1.0,0.3333333333333333,2.0,1.0,0.6309297535714575,5,1.0,0.38685280723454163,627,146,where http 400 documented,where http_400 documented
+q04,status_code,HTTP 500,1,find HTTP 500,586,tutorial/dependencies/dependencies-with-yield.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,586,586,find http 500,find http_500
+q05,status_code,HTTP 200,0,how to use HTTP 200,12,advanced/additional-responses.md,8,1.0,0.31546487678572877,1.0,1.0,1.0,1,1.0,1.0,627,12,how use http 200,how use http_200
+q06,path,/admin,2,find /admin,541,tutorial/bigger-applications.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,541,541,find admin,find /admin
+q07,path,/static/styles.css,1,what does /static/styles.css mean,141,advanced/templates.md,1,1.0,1.0,11.0,0.0,0.0,2,1.0,0.6309297535714575,141,246,what does static styles css mean,what does /static/styles.css mean
+q08,path,/items/private/,1,find /items/private/,600,tutorial/dependencies/index.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,600,600,find items private,find /items/private
+q09,path,/uploads/,1,find /uploads/,90,advanced/request-body-limits.md,2,1.0,0.6309297535714575,2.0,1.0,0.6309297535714575,3,1.0,0.5,693,415,find uploads,find /uploads
+q10,path,/home/user/code/superawesome-cli/app,1,what does /home/user/code/superawesome-cli/app mean,784,tutorial/testing.md,5,1.0,0.38685280723454163,15.0,0.0,0.0,8,1.0,0.31546487678572877,262,246,what does home user code superawesome cli app mean,what does /home/user/code/superawesome-cli/app mean
+q11,path,/components/schemas/ValidationError,1,what does /components/schemas/ValidationError mean,10,advanced/additional-responses.md,1,1.0,1.0,4.0,1.0,0.43067655807339306,2,1.0,0.6309297535714575,10,246,what does components schemas validationerror mean,what does /components/schemas/validationerror mean
+q12,path,/api/v1/openapi.json,2,find /api/v1/openapi.json,34,advanced/behind-a-proxy.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,34,34,find api v1 openapi json,find /api/v1/openapi.json
+q13,path,/items/bar,1,where is /items/bar documented,629,tutorial/handling-errors.md,1,1.0,1.0,2.0,1.0,0.6309297535714575,3,1.0,0.5,629,146,where items bar documented,where /items/bar documented
+q14,path,/files/{file_path},1,find /files/{file_path},666,tutorial/path-params.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,666,666,find files file_path,find /files/{file_path}
+q15,path,/dave.jpg,1,where is /dave.jpg documented,555,tutorial/body-nested-models.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,555,555,where dave jpg documented,where /dave.jpg documented
+q16,function,add_task(),1,what does add_task() mean,530,tutorial/background-tasks.md,2,1.0,0.6309297535714575,2.0,1.0,0.6309297535714575,2,1.0,0.6309297535714575,246,246,what does add_task mean,what does add_task() mean
+q17,function,router.frontend(),1,where is router.frontend() documented,622,tutorial/frontend.md,1,1.0,1.0,2.0,1.0,0.6309297535714575,2,1.0,0.6309297535714575,622,146,where router frontend documented,where router.frontend() documented
+q18,function,get_openapi(),1,find get_openapi(),298,how-to/extending-openapi.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,298,298,find get_openapi,find get_openapi()
+q19,function,data.items(),1,what does data.items() mean,684,tutorial/query-params-str-validations.md,38,0.0,0.0,4.0,1.0,0.43067655807339306,20,0.0,0.0,246,246,what does data items mean,what does data.items() mean
+q20,function,get_http_client(),1,what does get_http_client() mean,583,tutorial/dependencies/dependencies-with-yield.md,2,1.0,0.6309297535714575,8.0,1.0,0.31546487678572877,9,1.0,0.3010299956639812,246,246,what does get_http_client mean,what does get_http_client() mean
+q21,function,APIRoute.get_route_handler(),1,how to use APIRoute.get_route_handler(),296,how-to/custom-request-and-route.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,296,296,how use apiroute get_route_handler,how use apiroute.get_route_handler()
+q22,function,generate_stream(),1,what does generate_stream() mean,24,advanced/advanced-dependencies.md,12,0.0,0.0,12.0,0.0,0.0,23,0.0,0.0,246,246,what does generate_stream mean,what does generate_stream() mean
+q23,function,file.read(),2,find file.read(),133,advanced/stream-data.md,6,1.0,0.3562071871080222,1.0,1.0,1.0,4,1.0,0.43067655807339306,537,133,find file read,find file.read()
+q24,function,fetch(),1,what does fetch() mean,135,advanced/strict-content-type.md,18,0.0,0.0,11.0,0.0,0.0,25,0.0,0.0,246,246,what does fetch mean,what does fetch() mean
+q25,function,close(),1,where is close() documented,691,tutorial/request-files.md,30,0.0,0.0,3.0,1.0,0.5,23,0.0,0.0,21,146,where close documented,where close() documented
+q26,snake_camel,read_root,3,how to use read_root,324,index.md,2,1.0,0.6309297535714575,,0.0,0.0,2,1.0,0.6309297535714575,321,260,how use read_root,how use read_root
+q27,snake_camel,dependencies_1,1,where is dependencies_1 documented,577,tutorial/dependencies/classes-as-dependencies.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,577,577,where dependencies_1 documented,where dependencies_1 documented
+q28,snake_camel,query_or_cookie_extractor,1,how to use query_or_cookie_extractor,602,tutorial/dependencies/sub-dependencies.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,602,602,how use query_or_cookie_extractor,how use query_or_cookie_extractor
+q29,snake_camel,item_name,2,find item_name,327,index.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,327,327,find item_name,find item_name
+q30,snake_camel,hero_db,1,how to use hero_db,774,tutorial/sql-databases.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,774,774,how use hero_db,how use hero_db
+q31,snake_camel,contact_type,1,how to use contact_type,698,tutorial/request-form-models.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,698,698,how use contact_type,how use contact_type
+q32,snake_camel,say_hi,2,where is say_hi documented,128,advanced/settings.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,128,128,where say_hi documented,where say_hi documented
+q33,snake_camel,first_name,2,how to use first_name,337,python-types.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,337,337,how use first_name,how use first_name
+q34,snake_camel,pydantic_settings,3,how to use pydantic_settings,126,advanced/settings.md,3,1.0,0.5,,0.0,0.0,3,1.0,0.5,121,260,how use pydantic_settings,how use pydantic_settings
+q35,snake_camel,externalValue,1,find externalValue,721,tutorial/schema-extra-example.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,721,721,find externalvalue,find externalvalue
+q36,acronym,ISBN,1,what does ISBN mean,683,tutorial/query-params-str-validations.md,4,1.0,0.43067655807339306,4.0,1.0,0.43067655807339306,2,1.0,0.6309297535714575,246,246,what does isbn mean,what does isbn mean
+q37,acronym,OTLP,2,what does OTLP mean,80,advanced/opentelemetry.md,12,0.0,0.0,12.0,0.0,0.0,11,0.0,0.0,246,246,what does otlp mean,what does otlp mean
+q38,acronym,PSGI,1,find PSGI,4,_llm-test.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,4,4,find psgi,find psgi
+q39,acronym,ORMs,3,what does ORMs mean,762,tutorial/sql-databases.md,14,0.0,0.0,14.0,0.0,0.0,14,0.0,0.0,246,246,what does orms mean,what does orms mean
+q40,acronym,ASCII,2,what does ASCII mean,104,advanced/security/http-basic-auth.md,7,1.0,0.3333333333333333,7.0,1.0,0.3333333333333333,6,1.0,0.3562071871080222,246,246,what does ascii mean,what does ascii mean
+q41,acronym,ECDSA,1,how to use ECDSA,742,tutorial/security/oauth2-jwt.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,742,742,how use ecdsa,how use ecdsa
+q42,acronym,SPDX,2,find SPDX,645,tutorial/metadata.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,645,645,find spdx,find spdx
+q43,acronym,SPAs,1,find SPAs,623,tutorial/frontend.md,2,1.0,0.6309297535714575,3.0,1.0,0.5,1,1.0,1.0,415,415,find spas,find spas
+q44,acronym,CPUs,2,how to use CPUs,256,deployment/server-workers.md,1,1.0,1.0,1.0,1.0,1.0,1,1.0,1.0,256,256,how use cpus,how use cpus
+q45,path,/ws/{room},1,what does /ws/{room} mean,82,advanced/opentelemetry.md,2,1.0,0.6309297535714575,4.0,1.0,0.43067655807339306,2,1.0,0.6309297535714575,246,246,what does ws room mean,what does /ws/{room} mean
+q46,function,get_settings(),3,what does get_settings() mean,125,advanced/settings.md,3,1.0,0.5,10.0,1.0,0.2890648263178879,12,0.0,0.0,246,246,what does get_settings mean,what does get_settings() mean
+q47,snake_camel,base_url,1,where is base_url documented,370,reference/websockets.md,3,1.0,0.5,3.0,1.0,0.5,2,1.0,0.6309297535714575,146,146,where base_url documented,where base_url documented
+q48,path,/baz.jpg,2,where is /baz.jpg documented,554,tutorial/body-nested-models.md,2,1.0,0.6309297535714575,4.0,1.0,0.43067655807339306,3,1.0,0.5,555,555,where baz jpg documented,where /baz.jpg documented
+q49,function,app.delete(),3,what does app.delete() mean,715,tutorial/response-status-code.md,3,1.0,0.5,2.0,1.0,0.6309297535714575,3,1.0,0.5,246,246,what does app delete mean,what does app.delete() mean

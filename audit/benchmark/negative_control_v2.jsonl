@@ -1,0 +1,30 @@
+{"query_id": "neg2_01", "id_type": "status_code", "invented_identifier": "HTTP 488", "query": "why does a server return HTTP 488 invalid checksum"}
+{"query_id": "neg2_02", "id_type": "status_code", "invented_identifier": "HTTP 527", "query": "retrying requests after HTTP 527 backend drift"}
+{"query_id": "neg2_03", "id_type": "status_code", "invented_identifier": "HTTP 439", "query": "handling 439 status quota freeze in api gateway"}
+{"query_id": "neg2_04", "id_type": "status_code", "invented_identifier": "HTTP 541", "query": "configuring fallback when receiving HTTP 541"}
+{"query_id": "neg2_05", "id_type": "status_code", "invented_identifier": "HTTP 465", "query": "what triggers 465 status handshake rejected"}
+{"query_id": "neg2_06", "id_type": "status_code", "invented_identifier": "HTTP 516", "query": "logging HTTP 516 upstream mismatch errors"}
+{"query_id": "neg2_07", "id_type": "function", "invented_identifier": "fastapi.attach_beacon()", "query": "registering telemetry with fastapi.attach_beacon()"}
+{"query_id": "neg2_08", "id_type": "function", "invented_identifier": "os.path.fold_symlinks()", "query": "collapsing relative links via os.path.fold_symlinks()"}
+{"query_id": "neg2_09", "id_type": "function", "invented_identifier": "asyncio.barrier_flush()", "query": "synchronizing coroutines using asyncio.barrier_flush()"}
+{"query_id": "neg2_10", "id_type": "function", "invented_identifier": "hashlib.sha3_omega()", "query": "generating digests with hashlib.sha3_omega()"}
+{"query_id": "neg2_11", "id_type": "function", "invented_identifier": "socket.enable_zero_jitter()", "query": "reducing packet variance via socket.enable_zero_jitter()"}
+{"query_id": "neg2_12", "id_type": "function", "invented_identifier": "ctypes.bind_trampoline()", "query": "wrapping callbacks with ctypes.bind_trampoline()"}
+{"query_id": "neg2_13", "id_type": "function", "invented_identifier": "Path.is_ephemeral()", "query": "detecting ramdisk paths using Path.is_ephemeral()"}
+{"query_id": "neg2_14", "id_type": "function", "invented_identifier": "itertools.braid_streams()", "query": "interleaving generators with itertools.braid_streams()"}
+{"query_id": "neg2_15", "id_type": "path", "invented_identifier": "/v8/horizon/probe/{shard}", "query": "exposing health checks at /v8/horizon/probe/{shard}"}
+{"query_id": "neg2_16", "id_type": "path", "invented_identifier": "/admin/vault/rekey", "query": "securing /admin/vault/rekey endpoint with bearer auth"}
+{"query_id": "neg2_17", "id_type": "path", "invented_identifier": "/api/v6/pulsar/{node_id}", "query": "validating path params on /api/v6/pulsar/{node_id}"}
+{"query_id": "neg2_18", "id_type": "path", "invented_identifier": "/proc/sys/xenon", "query": "inspecting kernel flags under /proc/sys/xenon"}
+{"query_id": "neg2_19", "id_type": "path", "invented_identifier": "/events/v5/solstice", "query": "subscribing to sse stream at /events/v5/solstice"}
+{"query_id": "neg2_20", "id_type": "path", "invented_identifier": "/debug/graviton/trace", "query": "collecting spans from /debug/graviton/trace"}
+{"query_id": "neg2_21", "id_type": "snake_case", "invented_identifier": "MAX_COBALT_WORKERS", "query": "tuning MAX_COBALT_WORKERS for async throughput"}
+{"query_id": "neg2_22", "id_type": "snake_case", "invented_identifier": "strict_beryllium_headers", "query": "enabling strict_beryllium_headers on responses"}
+{"query_id": "neg2_23", "id_type": "snake_case", "invented_identifier": "keepalive_zephyr_ms", "query": "setting keepalive_zephyr_ms for idle sockets"}
+{"query_id": "neg2_24", "id_type": "snake_case", "invented_identifier": "pydantic_obsidian_schema", "query": "generating json schema with pydantic_obsidian_schema"}
+{"query_id": "neg2_25", "id_type": "snake_case", "invented_identifier": "tls_krypton_fallback", "query": "configuring tls_krypton_fallback for older peers"}
+{"query_id": "neg2_26", "id_type": "snake_case", "invented_identifier": "cache_aurora_ttl", "query": "overriding cache_aurora_ttl in reverse proxy"}
+{"query_id": "neg2_27", "id_type": "acronym", "invented_identifier": "QZMQ", "query": "bridging QZMQ messages into background tasks"}
+{"query_id": "neg2_28", "id_type": "acronym", "invented_identifier": "XVTP", "query": "parsing XVTP frame headers in middleware"}
+{"query_id": "neg2_29", "id_type": "acronym", "invented_identifier": "BNK7", "query": "validating BNK7 signatures during login"}
+{"query_id": "neg2_30", "id_type": "acronym", "invented_identifier": "KPLX", "query": "enabling KPLX compression on json payloads"}
